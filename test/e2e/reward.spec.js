@@ -270,12 +270,26 @@
     await child(page,true); await expect(page.locator('#reward-list')).toContainText('家長說：下次再換');
   });
 
+  // The home page prefetches rewards into a 60s cache (T-025); a fresh cache is drawn at once with no skeleton.
+  // Cold screens need that cache gone, so wait for the prefetch to settle, drop it, then check it stays gone.
+  async function cold(page,mode) {
+    await page.waitForFunction(()=>!rewardPrefetching);
+    await page.evaluate(()=>Object.keys(localStorage).filter(k=>k.includes(':reward-cache:')).forEach(k=>localStorage.removeItem(k)));
+    await page.goto(base+'?mock='+mode);
+    expect(await page.evaluate(()=>Object.keys(localStorage).filter(k=>k.includes(':reward-cache:')))).toEqual([]);
+  }
   test('G2: slow, offline, empty rewards and no pending screens',async ({page})=>{
-    await page.goto(base+'?mock=slow');
+    await cold(page,'slow');
     await page.locator('#rewards-home').click();
-    await expect(page.locator('.reward-skeleton').first()).toBeVisible();
+    await expect(page.locator('#reward-list .reward-skeleton')).toBeVisible();
+    await expect(page.locator('#reward-wallet .reward-skeleton')).toHaveCount(2);
+    await expect(page.locator('#reward-list')).toContainText('正在跟雲端對銀、金徽章數');
+    await expect(page.locator('[data-apply]')).toHaveCount(0);
     await expect(page.locator('.reward-skeleton')).toHaveCount(0);
-    await page.goto(base+'?mock=offline'); await page.locator('#rewards-home').click();
+    await expect(page.locator('#reward-wallet')).toContainText('可用5');
+    await expect(page.locator('[data-apply]')).toHaveCount(3);
+    await expect(page.locator('#reward-list')).not.toContainText('正在跟雲端對銀、金徽章數');
+    await cold(page,'offline'); await page.locator('#rewards-home').click();
     await expect(page.locator('#reward-page')).toContainText('連不到雲端，現在不能申請');
     await expect(page.locator('[data-apply]')).toHaveCount(0);
     // empty mode seeds only on first launch; clear the mock snapshot before reloading.
