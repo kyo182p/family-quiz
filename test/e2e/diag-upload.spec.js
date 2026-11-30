@@ -237,4 +237,22 @@
       }
     });
   }
+
+  // R4: iOS hides the page while the photo picker or camera is open; the chosen photo must survive.
+  test('R4 picker: tap upload, page hidden then visible, chosen photo shows and parent stays unlocked',async ({page})=>{
+    await openExam(page);
+    const setVis=state=>page.evaluate(state=>{Object.defineProperty(document,'visibilityState',{configurable:true,value:state});document.dispatchEvent(new Event('visibilitychange'))},state);
+    const file=await fakeExam(page,1);
+    const [chooser]=await Promise.all([page.waitForEvent('filechooser'),page.locator('#ex-upload').tap()]);
+    await setVis('hidden');
+    await expect(page.locator('#ex-form')).toBeVisible();
+    await setVis('visible');
+    await chooser.setFiles(file);
+    await expect(page.locator('#ex-pages img')).toHaveCount(1);
+    expect(await page.evaluate(()=>exPhotos.length)).toBe(1);
+    expect(await page.evaluate(()=>PARENT_SESSION!==null)).toBe(true);
+    if (shots) { await page.locator('#ex-pages').scrollIntoViewIfNeeded(); await page.screenshot({path:path.join(shots,'thumb.png')}); }
+    await setVis('hidden');
+    await expect(page.locator('#ex-form')).toHaveCount(0);
+  });
 })();
