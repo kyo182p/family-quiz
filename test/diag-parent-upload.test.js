@@ -201,3 +201,45 @@ test('R3 fix screen: second finger cancels the box in progress and pinches inste
   assert.equal(w.eval('exPhotos[0].boxes.length'),0);
   c.onpointerdown(ev(1,0,0));c.onpointerdown(ev(2,1,0));c.onpointermove(ev(2,100,0));assert.match(c.style.transform,/scale\(6\)/);
 });
+
+/* R4: iOS hides the page while the photo picker or camera is open. Only a fresh tap on the file input may skip the lock. */
+function vis(w,state){Object.defineProperty(w.document,'visibilityState',{configurable:true,value:state});w.document.dispatchEvent(new w.Event('visibilitychange'))}
+async function pick(a,n=1){const {w,q}=a,input=q('#ex-files');Object.defineProperty(input,'files',{configurable:true,value:Array.from({length:n},(_,i)=>new w.File(['fake'],'page'+i+'.jpg',{type:'image/jpeg'}))});input.dispatchEvent(new w.Event('change'));await until(()=>w.eval('exPhotos.length')===n);await settle()}
+const locked=w=>w.eval('PARENT_SESSION')===null&&!w.document.querySelector('#ex-form');
+
+test('R4 decoy 1: tap upload, page hidden then visible, change adds the photo and parent stays unlocked',async t=>{
+  const a=await open(t),{w,q}=a;q('#ex-upload').click();
+  vis(w,'hidden');await settle();assert.equal(locked(w),false);assert.ok(q('#ex-files'));
+  vis(w,'visible');await pick(a);
+  assert.equal(w.eval('exPhotos.length'),1);assert.equal(q('#ex-pages img').getAttribute('src'),'blob:fake-0');
+  assert.equal(locked(w),false);assert.ok(w.eval('PARENT_SESSION'));
+});
+
+test('R4 decoy 2: hidden without tapping the file input locks and clears photos',async t=>{
+  const a=await open(t),{w}=a;await a.add(1);assert.equal(w.eval('exPhotos.length'),1);
+  vis(w,'hidden');await settle();assert.equal(locked(w),true);assert.equal(w.eval('exPhotos.length'),0);
+});
+
+test('R4 decoy 3: hidden more than five minutes after tapping the file input locks',async t=>{
+  const a=await open(t),{w,q}=a;await a.add(1);const now=w.Date.now();q('#ex-files').click();
+  w.Date.now=()=>now+6*60*1000;vis(w,'hidden');await settle();
+  assert.equal(locked(w),true);assert.equal(w.eval('exPhotos.length'),0);
+});
+
+test('R4 decoy 4: hidden after the photo was chosen locks',async t=>{
+  const a=await open(t),{w,q}=a;q('#ex-files').click();await pick(a);
+  vis(w,'hidden');await settle();assert.equal(locked(w),true);assert.equal(w.eval('exPhotos.length'),0);
+});
+
+test('R4 decoy 5: picker cancelled, visible for over a second without change, next hidden locks',async t=>{
+  const a=await open(t),{w,q}=a;await a.add(1);q('#ex-files').click();
+  vis(w,'hidden');await settle();assert.equal(locked(w),false);
+  vis(w,'visible');await new Promise(r=>setTimeout(r,1100));
+  vis(w,'hidden');await settle();assert.equal(locked(w),true);assert.equal(w.eval('exPhotos.length'),0);
+});
+
+test('R4 pagehide ends the picking state and still clears photos',async t=>{
+  const a=await open(t),{w,q}=a;await a.add(1);q('#ex-files').click();
+  w.dispatchEvent(new w.Event('pagehide'));assert.equal(w.eval('exPhotos.length'),0);assert.equal(w.eval('exPickAt'),0);
+  vis(w,'hidden');await settle();assert.equal(locked(w),true);
+});

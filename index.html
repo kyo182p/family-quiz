@@ -4767,14 +4767,14 @@ let parentEpoch=0,parentTimer=null;
 const parentHere=()=>location.hash==='#parent';
 function parentActivity(){clearTimeout(parentTimer);if(parentHere())parentTimer=setTimeout(parentLock,PARENT_IDLE_MS)}
 function parentLock(){
-  exClearPhotos();exForgetJob();
+  exPickEnd();exClearPhotos();exForgetJob();
   const session=PARENT_SESSION;PARENT_SESSION=null;parentEpoch++;clearTimeout(parentTimer);
   parentCacheClear();
   document.getElementById('parent-page')?.replaceChildren();
   if(session)api('parentLogout',{session}).catch(()=>{});
   if(parentHere())parentPage();
 }
-document.addEventListener('visibilitychange',()=>{if(parentHere()&&document.visibilityState==='hidden')parentLock()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')exPickVisible();else if(parentHere()&&!exPicking())parentLock()});
 for(const event of ['pointerdown','pointermove','keydown'])document.addEventListener(event,()=>{if(parentHere())parentActivity()},{passive:true});
 window.addEventListener('hashchange',()=>{closeChildOverlays();parentLock();if(!parentHere())libHome()});
 async function parentCall(action,data={}){
@@ -5364,7 +5364,12 @@ function exClearPhotos(){
   document.querySelectorAll('#ex-pages img').forEach(img=>img.removeAttribute('src'));
   exPhotos=[];exCanvases=[];exInput=null;
 }
-window.addEventListener('pagehide',()=>{exClearPhotos();exForgetJob()});
+window.addEventListener('pagehide',()=>{exPickEnd();exClearPhotos();exForgetJob()});
+/* iOS 開相機或相簿時頁面會轉 hidden；只有剛按下考卷照片欄、5 分鐘內、尚未選完時，這次 hidden 不上鎖 */
+const EX_PICK_MS=300000;let exPickAt=0,exPickTimer=null;
+function exPickEnd(){exPickAt=0;clearTimeout(exPickTimer);exPickTimer=null}
+function exPicking(){const age=Date.now()-exPickAt;if(exPickAt&&age>=0&&age<EX_PICK_MS&&exInput?.isConnected)return true;exPickEnd();return false}
+function exPickVisible(){if(exPickAt){clearTimeout(exPickTimer);exPickTimer=setTimeout(exPickEnd,1000)}}
 function exReview(id,root){if(typeof viewExamReview==='function')viewExamReview(id);else root.querySelector('#ex-message').textContent='下一步畫面準備中'}
 async function viewExamUpload(root,alive){
   root.innerHTML='<section class="card par" id="ex-panel"><h2>考卷分析</h2><p id="ex-message" role="status">讀取中…</p><div id="ex-body"></div><section id="ex-devices"></section><div id="ex-records"></div><p id="ex-label">AI 判讀，請家長確認</p></section>';
@@ -5403,6 +5408,7 @@ async function viewExamUpload(root,alive){
       const now=new Date();body.querySelector('#ex-date').value=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
       let loading=false;
       exInput=body.querySelector('#ex-files');body.querySelector('#ex-upload').onclick=()=>exInput?.click();
+      exInput.addEventListener('click',()=>{exPickEnd();exPickAt=Date.now()});
       function update(){
         const n=exPhotos.length;body.querySelector('.quota').textContent='這份大約扣 '+n+' 次 AI · 今天還剩 '+left+' 次';
         body.querySelector('#ex-limit').textContent=left<n?'今天的次數不夠。可以先移除幾頁、只分析部分頁，或明天再分析。':'';
@@ -5411,7 +5417,7 @@ async function viewExamUpload(root,alive){
       }
       form.oninput=update;select.onchange=()=>{pid=select.value;defaults();update();records().catch(()=>{if(alive())msg.textContent=EX_NETWORK_ERROR})};
       exInput.onchange=async e=>{
-        if(loading)return;loading=true;update();const gen=exGeneration,files=Array.from(e.target.files);let loadingError=false;
+        exPickEnd();if(loading)return;loading=true;update();const gen=exGeneration,files=Array.from(e.target.files);let loadingError=false;
         msg.textContent=files.length+exPhotos.length>4?'一次最多 4 頁。':'';
         try{for(const file of files.slice(0,Math.max(0,4-exPhotos.length))){
           const url=URL.createObjectURL(file),img=new Image();exUrls.add(url);
