@@ -27,7 +27,7 @@ async function open(t){
   const results={};for(const key of ['code:N-1-1','code:N-1-2'])results[key]=env.run('judgeWeak',items.filter(x=>x.weakKey===key),answers);
   env.run('diagPut','checks',{checkId:'math-check',examId:'math',fk,subject:'math',items:JSON.stringify(items),doneAt:Date.parse('2026-11-07T00:00:00Z'),createdAt:Date.parse('2026-11-03'),resultJSON:JSON.stringify(results)});
   const errors=[],warnings=[],vc=new VirtualConsole();vc.on('jsdomError',e=>{if(!e.message.includes('navigation'))errors.push(e)});vc.on('warn',x=>warnings.push(x));
-  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}};w.confirm=()=>{throw Error('confirm forbidden')}}});
+  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){try{w.localStorage.setItem('diag-mode','full')}catch(e){}w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}};w.confirm=()=>{throw Error('confirm forbidden')}}});
   const w=dom.window;t.after(()=>{w.close();assert.deepEqual(errors,[])});await settle();
   w.fetch=async(url,options)=>{assert.equal(String(url),'mock://gas');return {json:async()=>post(JSON.parse(options.body).action,JSON.parse(options.body))}};
   w.parentSession=session;w.eval('PARENT_SESSION=parentSession');w.document.querySelectorAll('script').forEach(s=>s.remove());await w.parentMain('exam');

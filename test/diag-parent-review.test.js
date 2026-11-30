@@ -41,7 +41,7 @@ async function open(t,{left=10,subject='math',noWeak=false,secondChild=false}={}
   });
   let rejectSave=false,pending=false,holdMake=null,failCurriculum=false;
   const requests=[],errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>{if(!e.message.includes('navigation'))errors.push(e)});
-  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){
+  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){try{w.localStorage.setItem('diag-mode','full')}catch(e){}
     w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});
     w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}};
   }});

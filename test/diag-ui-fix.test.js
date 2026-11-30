@@ -20,7 +20,7 @@ async function open(t){
   const check={checkId:'ui-check',examId:exam.examId,fk:exam.fk,subject:'math',items:JSON.stringify(items),doneAt:Date.parse('2026-11-07'),createdAt:Date.parse('2026-11-03'),resultJSON:JSON.stringify({'code:N-1-1':env.run('judgeWeak',items,answers)})};
   env.run('diagPut','checks',check);
   const errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>{if(!e.message.includes('navigation'))errors.push(e)});
-  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){
+  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){try{w.localStorage.setItem('diag-mode','full')}catch(e){}
     w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});
     w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}};
   }});

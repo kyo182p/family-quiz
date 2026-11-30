@@ -36,7 +36,7 @@ async function open(t,{consent=true,mode='',left=10}={}){
   env.props.setProperty(env.run('countKey',env.run('findFamily','TEST-0000')),String(10-left));
   const errors=[],requests=[],revoked=[],created=[],canvases=[],fills=[],exports=[],vc=new VirtualConsole();
   vc.on('jsdomError',e=>{if(!e.message.includes('navigation'))errors.push(e)});
-  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){
+  const dom=new JSDOM(html,{url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){try{w.localStorage.setItem('diag-mode','full')}catch(e){}
     w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});
     w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}};
     w.URL.createObjectURL=()=>{const url='blob:fake-'+created.length;created.push(url);return url};
