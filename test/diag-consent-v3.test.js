@@ -44,7 +44,7 @@ test('T042 parent with stored v2 consent sees the updated consent notice',async 
   const errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>{if(!e.message.includes('navigation'))errors.push(e)});
   const dom=new JSDOM(fs.readFileSync(path.join(dir,'index.html'),'utf8'),{
     url:'https://quiz.invalid/#parent',runScripts:'dangerously',virtualConsole:vc,
-    beforeParse(w){w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}}}
+    beforeParse(w){try{w.localStorage.setItem('diag-mode','full')}catch(e){}w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}}}
   });
   const w=dom.window;t.after(()=>{w.close();assert.deepEqual(errors,[])});
   for(let i=0;i<10;i++)await new Promise(r=>setImmediate(r));

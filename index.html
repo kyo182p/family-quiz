@@ -347,6 +347,10 @@ h2.ct{margin:0;font-size:1.2rem;font-weight:inherit;line-height:1.5}
 .doclist small{display:block;color:var(--muted);font-size:.85rem}
 .docbtns{display:flex;gap:6px;align-items:center;flex-shrink:0}
 .docbtns .chip{margin:0}
+/* --- 考卷快速分析 --- */
+.ex-summary{background:var(--sun-soft);color:var(--sun-ink);padding:12px;border-radius:12px;margin-bottom:12px}
+.ex-summary h3{margin:0 0 6px}.ex-summary p{margin:4px 0}
+.ex-units{margin:4px 0 12px;padding-left:1.2em}
 /* --- 閱讀測驗 --- */
 .passage mark.ev{background:var(--sun);color:#222;border-radius:4px;padding:1px 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .evnote{color:var(--muted)}
@@ -5402,15 +5406,23 @@ async function viewExamUpload(root,alive){
       slot.querySelectorAll('[data-ex-review]').forEach(b=>b.onclick=()=>exReview(b.dataset.exReview,root));
     }
     function upload(){
-      body.innerHTML='<button id="ex-upload" class="ghost">上傳考卷</button><form id="ex-form"><p class="ex-tip">拍照前，先用便利貼或手指遮住姓名、座號、學校、班級、分數、老師評語和家長簽名。</p><label>孩子<select id="ex-player">'+players.map(p=>'<option value="'+esc(p.id)+'">'+esc(p.name)+'</option>').join('')+'</select></label><fieldset><legend>科目</legend><div class="chips" role="radiogroup" aria-label="科目">'+DIAG_SUBJECTS.map(s=>'<label class="chip"><input type="radio" name="ex-subject" value="'+s+'" '+(s==='math'?'checked':'')+'>'+DIAG_SUBJECT_NAME[s]+'</label>').join('')+'</div></fieldset><label>年級<select required id="ex-grade"><option value="">請選年級</option>'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'">'+n+' 年級</option>').join('')+'</select></label><label>學期<select id="ex-term"><option value="1">上學期</option><option value="2">下學期</option></select></label><label>考試日期<input id="ex-date" type="date" required></label><p>一頁拍一張，四個角都要入鏡，不要斜拍。</p><label>考卷照片<input id="ex-files" type="file" accept="image/*" multiple></label><div class="ex-pages" id="ex-pages"></div><p class="quota"></p><p id="ex-limit" role="status"></p><button class="big" id="ex-next" disabled>下一步：確認</button></form><div id="ex-progress"></div>';
+      body.innerHTML='<button id="ex-upload" class="ghost">上傳考卷</button><form id="ex-form"><p class="ex-tip" id="ex-tip"></p><fieldset><legend>分析方式</legend><div class="chips" role="radiogroup" aria-label="分析方式">'+[['wrong','快速：只拍錯題'],['full','完整：整張都拍']].map(([v,t])=>'<label class="chip"><input type="radio" name="ex-mode" value="'+v+'" '+(exMode()===v?'checked':'')+'>'+t+'</label>').join('')+'</div></fieldset><label>孩子<select id="ex-player">'+players.map(p=>'<option value="'+esc(p.id)+'">'+esc(p.name)+'</option>').join('')+'</select></label><fieldset><legend>科目</legend><div class="chips" role="radiogroup" aria-label="科目">'+DIAG_SUBJECTS.map(s=>'<label class="chip"><input type="radio" name="ex-subject" value="'+s+'" '+(s==='math'?'checked':'')+'>'+DIAG_SUBJECT_NAME[s]+'</label>').join('')+'</div></fieldset><label>年級<select required id="ex-grade"><option value="">請選年級</option>'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'">'+n+' 年級</option>').join('')+'</select></label><label>課本版本（可不選）<select id="ex-pub"><option value="">不確定</option>'+EX_PUBLISHERS.map(v=>'<option>'+v+'</option>').join('')+'</select></label><label data-ex-full>學期<select id="ex-term"><option value="1">上學期</option><option value="2">下學期</option></select></label><label data-ex-full>考試日期<input id="ex-date" type="date" required></label><p id="ex-how"></p><label>考卷照片<input id="ex-files" type="file" accept="image/*" multiple></label><div class="ex-pages" id="ex-pages"></div><p class="quota"></p><p id="ex-limit" role="status"></p><button class="big" id="ex-next" disabled>下一步：確認</button></form><div id="ex-progress"></div>';
       const form=body.querySelector('form'),select=body.querySelector('#ex-player');select.value=pid;
-      function defaults(){const p=players.find(p=>p.id===pid);body.querySelector('#ex-grade').value=p.grade||'';body.querySelector('#ex-term').value=p.term===2?'2':'1'}defaults();
+      const subjectNow=()=>form.querySelector('[name=ex-subject]:checked').value;
+      function defaults(){const p=players.find(p=>p.id===pid),saved=exSettings(pid);body.querySelector('#ex-grade').value=saved.grade||p.grade||'';body.querySelector('#ex-term').value=exMode()==='wrong'?String(exTermNow()):p.term===2?'2':'1';body.querySelector('#ex-pub').value=EX_PUBLISHERS.includes(saved.pub?.[subjectNow()])?saved.pub[subjectNow()]:''}defaults();
+      // 快速分析：只拍錯題，學期與日期自動帶入，不用填
+      function modeView(){const wrong=exMode()==='wrong';body.querySelectorAll('[data-ex-full]').forEach(el=>el.hidden=wrong);
+        body.querySelector('#ex-tip').textContent=wrong?'只拍答錯的題目就好。題組（一篇文章、一個情境或一張圖表配好幾題）只要錯一題，就把整個題組連同文章或圖表拍進來。盡量不要拍到姓名、座號和分數。':'拍照前，先用便利貼或手指遮住姓名、座號、學校、班級、分數、老師評語和家長簽名。';
+        body.querySelector('#ex-how').textContent=wrong?'一次最多 4 張。要拍到老師的批改記號，字要清楚、不要斜拍。':'一頁拍一張，四個角都要入鏡，不要斜拍。';
+        body.querySelector('#ex-upload').textContent=wrong?'拍錯題':'上傳考卷'}
+      body.querySelectorAll('[name=ex-mode]').forEach(r=>r.onchange=()=>{try{localStorage.setItem('diag-mode',r.value)}catch(e){}defaults();modeView();update()});
+      body.querySelectorAll('[name=ex-subject]').forEach(r=>r.addEventListener('change',()=>defaults()));
       const now=new Date();body.querySelector('#ex-date').value=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
-      let loading=false;
+      let loading=false;modeView();
       exInput=body.querySelector('#ex-files');body.querySelector('#ex-upload').onclick=()=>exInput?.click();
       exInput.addEventListener('click',()=>{exPickEnd();exPickAt=Date.now()});
       function update(){
-        const n=exPhotos.length;body.querySelector('.quota').textContent='這份大約扣 '+n+' 次 AI · 今天還剩 '+left+' 次';
+        const n=exPhotos.length;body.querySelector('.quota').textContent='這份大約扣 '+n+' 次 AI'+(exMode()==='wrong'?'，出挑戰另扣 1 次':'')+' · 今天還剩 '+left+' 次';
         body.querySelector('#ex-limit').textContent=left<n?'今天的次數不夠。可以先移除幾頁、只分析部分頁，或明天再分析。':'';
         body.querySelector('#ex-next').disabled=!n||left<n||!form.checkValidity()||loading||!!exJob?.busy||!!exJob?.pages.some(p=>p.state==='failed');
         const pages=body.querySelector('#ex-pages');pages.replaceChildren();exPhotos.forEach((p,i)=>{const wrap=document.createElement('div'),img=document.createElement('img'),b=document.createElement('button');img.src=p.url;img.alt='第 '+(i+1)+' 頁';b.type='button';b.className='iconbtn';b.textContent='移除';b.onclick=()=>{exRevoke(p.url);p.img.removeAttribute('src');exPhotos.splice(i,1);update()};wrap.append(img,b);pages.append(wrap)});
@@ -5428,7 +5440,10 @@ async function viewExamUpload(root,alive){
         }}finally{loading=false;e.target.value='';if(gen===exGeneration&&alive()&&body.querySelector('#ex-form'))update()}
         if(loadingError&&alive())msg.textContent=EX_IMAGE_ERROR;
       };
-      form.onsubmit=e=>{e.preventDefault();if(body.querySelector('#ex-next').disabled)return;const meta={playerId:pid,subject:form.querySelector('[name=ex-subject]:checked').value,grade:Number(body.querySelector('#ex-grade').value),term:Number(body.querySelector('#ex-term').value),examDate:body.querySelector('#ex-date').value};viewRedact(root,body,meta,alive,records)};
+      form.onsubmit=e=>{e.preventDefault();if(body.querySelector('#ex-next').disabled)return;const meta={playerId:pid,subject:form.querySelector('[name=ex-subject]:checked').value,grade:Number(body.querySelector('#ex-grade').value),term:Number(body.querySelector('#ex-term').value),examDate:body.querySelector('#ex-date').value};
+        const pub=body.querySelector('#ex-pub').value;if(exMode()==='wrong')meta.mode='wrong';if(pub)meta.publisher=pub;
+        const saved=exSettings(pid);exSettings(pid,{grade:meta.grade,pub:{...(saved.pub||{}),[meta.subject]:pub}});
+        viewRedact(root,body,meta,alive,records)};
       exRefresh=()=>{if(!alive())return;if(exJob?.left!==null&&exJob?.left!==undefined)left=exJob.left;if(body.querySelector('#ex-form'))update();if(exJob)viewAnalyzing(root,exJob,alive,records);records().catch(()=>{})};
       update();if(exJob)viewAnalyzing(root,exJob,alive,records);
     }
@@ -5446,9 +5461,10 @@ const EX_MAX_ZOOM=6;
 function exDropCanvases(){for(const c of exCanvases)c.width=c.height=0;exCanvases=[]}
 function viewRedact(root,body,meta,alive,records){
   exDropCanvases();
-  body.innerHTML='<h3>這些都遮好了嗎？</h3><p>每頁看一下。還有沒遮到的，按「補塗黑」用手指畫黑框。</p><div id="ex-canvas-pages"></div><div id="ex-checks">'+['姓名、座號','學校、班級','分數','老師評語和家長簽名（含背面）'].map(t=>'<label><input type="checkbox">'+t+'</label>').join('')+'</div><button class="big" id="ex-send" disabled>送出分析</button>';
+  const quick=meta.mode==='wrong';
+  body.innerHTML=(quick?'<h3>照片裡有拍到個資嗎？</h3><p>有拍到姓名、座號、學校、班級或分數的話，按「補塗黑」用手指畫黑框。':'<h3>這些都遮好了嗎？</h3><p>每頁看一下。還有沒遮到的，按「補塗黑」用手指畫黑框。')+'</p><div id="ex-canvas-pages"></div><div id="ex-checks">'+(quick?['照片裡沒有姓名、座號、學校、班級、分數，或已經塗黑']:['姓名、座號','學校、班級','分數','老師評語和家長簽名（含背面）']).map(t=>'<label><input type="checkbox">'+t+'</label>').join('')+'</div><button class="big" id="ex-send" disabled>送出分析</button>';
   exPhotos.forEach((p,i)=>{
-    const article=document.createElement('article');article.className='ex-thumb';article.innerHTML='<canvas aria-label="第 '+(i+1)+' 頁縮圖"></canvas><div><p>第 '+(i+1)+' 頁'+(p.boxes.length?'，已塗黑 '+p.boxes.length+' 處':'')+'</p><button type="button" class="iconbtn" data-ex-fix>補塗黑</button></div>';body.querySelector('#ex-canvas-pages').append(article);
+    const article=document.createElement('article');article.className='ex-thumb';article.innerHTML='<canvas aria-label="第 '+(i+1)+' 頁縮圖"></canvas><div><p>第 '+(i+1)+(quick?' 張':' 頁')+(p.boxes.length?'，已塗黑 '+p.boxes.length+' 處':'')+'</p><button type="button" class="iconbtn" data-ex-fix>補塗黑</button></div>';body.querySelector('#ex-canvas-pages').append(article);
     const c=article.querySelector('canvas'),plan=redactPlan(p.img.naturalWidth,p.img.naturalHeight,p.boxes,240);c.width=plan.w;c.height=plan.h;exCanvases.push(c);
     const ctx=c.getContext('2d');ctx.globalAlpha=1;ctx.drawImage(p.img,0,0,c.width,c.height);ctx.fillStyle='#000';for(const r of plan.rects)ctx.fillRect(r.x,r.y,r.w,r.h);
     article.querySelector('[data-ex-fix]').onclick=()=>viewFix(root,body,meta,alive,records,p,i);
@@ -5467,7 +5483,7 @@ function viewRedact(root,body,meta,alive,records){
       exClearPhotos();
       const job={meta,pages,examId:null,busy:true,left:null,total:0};exJob=job;body.innerHTML='<div id="ex-progress"></div>';viewAnalyzing(root,job,alive,records);
       let codes=[];if(meta.subject==='math')try{const response=await fetch('data/curriculum/math.json');codes=(await response.json()).filter(x=>x.grade<=meta.grade).map(x=>x.code)}catch(e){}
-      job.meta.codes=codes;if(exJob!==job)return;await exAnalyze(job,job.pages,root,alive,records);
+      job.meta.codes=codes;const book=await exUnits(meta);if(book.units.length){job.meta.units=book.units;job.meta.unitWord=book.word}if(exJob!==job)return;await exAnalyze(job,job.pages,root,alive,records);
     }catch(e){if(gen===exGeneration)exClearPhotos();if(alive())root.querySelector('#ex-message').textContent=EX_NETWORK_ERROR}
   };
 }
@@ -5512,6 +5528,43 @@ async function exAnalyze(job,pages,root,alive,records){
   job.busy=false;
   if(exRefresh)exRefresh();
   viewAnalyzing(root,job,alive,records);
+  if(job.meta.mode==='wrong'&&job.examId&&exJob===job&&alive()&&job.pages.every(p=>p.state==='done'))await exQuick(job.examId);
+}
+// ===== 快速分析（只拍錯題）=====
+const EX_PUBLISHERS=['康軒','翰林','南一','其他'];
+function exMode(){try{return localStorage.getItem('diag-mode')==='full'?'full':'wrong'}catch(e){return 'wrong'}}
+function exSettings(pid,value){const key='diag-set:'+FAMILY.code+':'+pid;try{if(value)localStorage.setItem(key,JSON.stringify(value));return JSON.parse(localStorage.getItem(key))||{}}catch(e){return {}}}
+// 8 月到隔年 1 月是上學期，2 月到 7 月是下學期
+function exTermNow(d=new Date()){const m=d.getMonth()+1;return m>=8||m===1?1:2}
+function exSchoolYear(dateText){const [y,m]=String(dateText).split('-').map(Number);return (m>=8?y:y-1)-1911}
+// 依學年度、學期、科目、版本、年級查課本單元表；查不到就回空陣列（分析照做，只是不標單元）
+async function exUnits(meta){
+  const none={units:[],word:'單元'};
+  if(!meta.publisher||meta.publisher==='其他')return none;
+  try{
+    const response=await fetch('data/units/'+exSchoolYear(meta.examDate)+'-'+meta.term+'.json');if(response.ok===false)return none;
+    const books=await response.json(),subjects=meta.grade<=2&&(meta.subject==='sci'||meta.subject==='soc')?['life']:[meta.subject];
+    const book=(Array.isArray(books)?books:[]).find(b=>subjects.includes(b.subject)&&b.publisher===meta.publisher&&b.grade===meta.grade);
+    return {units:(book?.units||[]).filter(u=>u&&typeof u.title==='string'&&u.title).slice(0,40).map(u=>({no:String(u.no).slice(0,4),title:u.title.slice(0,40)})),word:['課','主題'].includes(book?.word)?book.word:'單元'};
+  }catch(e){return none}
+}
+// 快速分析會直接跳到挑戰預覽，所以把這次的分析摘要放在預覽最上面
+function exQuickSummary(ctx){
+  const counts=ctx.counts||{},total=Object.keys(DIAG_CAUSE_NAME).reduce((n,k)=>n+(counts[k]||0),0);
+  return '<section class="ex-summary" data-ex-summary><h3>這次的分析：共錯 '+total+' 題</h3><p>'+Object.entries(DIAG_CAUSE_NAME).filter(([k])=>counts[k]).map(([k,label])=>esc(label)+' '+counts[k]+' 題').join('、')+'</p>'+((ctx.units||[]).length?'<p>錯題落在：'+ctx.units.map(u=>esc(u.unit)+'（'+u.n+' 題）').join('、')+'</p>':'')+'<p>已存進'+esc(ctx.name)+'的'+esc(DIAG_SUBJECT_NAME[ctx.exam.subject])+'紀錄。下面是依弱點出的挑戰題。</p></section>';
+}
+const exRank=x=>x.needsReview?0:x.confidence==='lo'?1:x.teacherMark&&x.teacherMark!=='none'&&x.teacherMark!==x.verdict?2:3;
+// AI 有把握的題目直接收下；有看不清楚的題目才請家長確認
+async function exQuick(examId){
+  const root=document.getElementById('parent-list'),epoch=parentEpoch,ok=()=>!!root&&root.isConnected&&epoch===parentEpoch&&!!PARENT_SESSION;
+  const note=root?.querySelector('#ex-message');if(note)note.textContent='整理分析結果中…';
+  try{
+    const j=await parentCall('diag_examItems',{examId});if(!ok())return;
+    if(j.items.some(x=>exRank(x)<3))return viewExamReview(examId);
+    const ctx=await exExamContext(j.exam),result=await parentCall('diag_confirmExam',{examId,items:[]});
+    if(exJob?.examId===examId){exClearPhotos();exForgetJob()}
+    if(ok())await viewSubjectResult({...ctx,...result});
+  }catch(e){if(ok())viewExamReview(examId)}
 }
 function viewAnalyzing(root,job,alive,records){
   if(!alive())return;const slot=root.querySelector('#ex-progress');if(!slot)return;
@@ -5545,7 +5598,7 @@ async function viewExamReview(examId){
     if(!root.isConnected||epoch!==parentEpoch||!PARENT_SESSION)return;
     ui=exReviewScreen('確認分析');if(!ui)return;
     const items=j.items.map(x=>({...x})),edited=new Map();
-    const rank=x=>x.needsReview?0:x.confidence==='lo'?1:x.teacherMark&&x.teacherMark!=='none'&&x.teacherMark!==x.verdict?2:3;
+    const rank=exRank;
     const sorted=items.slice().sort((a,b)=>rank(a)-rank(b)),flagged=sorted.filter(x=>rank(x)<3),other=sorted.filter(x=>rank(x)===3);
     ui.msg.textContent='AI 判讀，請家長確認';
     ui.body.innerHTML='<p>AI 是照老師的紅筆判對錯；黃框是看不清楚或和老師記號不一樣的題，請先看。改這裡不扣次數。</p><div data-ex-flags></div><details><summary>其他 '+other.length+' 題（看起來沒問題）</summary><div data-ex-other></div></details><button class="big" id="ex-save">都看過了，存下來</button>';
@@ -5582,14 +5635,14 @@ async function exCurriculum(subject){
 }
 async function viewSubjectResult(ctx){
   const ui=exReviewScreen('這一科的分析結果');if(!ui)return;
-  const counts=ctx.counts,weak=(ctx.weak||ctx.profile?.weak||[]).filter(w=>w.examQs?.length>=2).slice(0,3),total=Object.keys(DIAG_CAUSE_NAME).reduce((n,k)=>n+(counts[k]||0),0);
+  const counts=ctx.counts,quick=ctx.exam.mode==='wrong',weak=(ctx.weak||ctx.profile?.weak||[]).filter(w=>w.examQs?.length>=(quick?1:2)).slice(0,3),total=Object.keys(DIAG_CAUSE_NAME).reduce((n,k)=>n+(counts[k]||0),0);
   const curriculum=await exCurriculum(ctx.exam.subject);if(!ui.alive())return;
   ctx={...ctx,weak};ui.msg.textContent='';
-  ui.body.innerHTML='<h3>共錯 '+total+' 題</h3><div class="causes" aria-label="錯因分布">'+Object.entries(DIAG_CAUSE_NAME).map(([k,label])=>'<div class="cz" data-cause="'+k+'"><span>'+esc(label)+'</span><span class="bar-track"><i style="width:'+((counts[k]||0)/Math.max(total,1)*100)+'%"></i></span><span data-count="'+(counts[k]||0)+'">'+(counts[k]||0)+' 題</span></div>').join('')+'</div>'+weak.map(w=>'<article class="weak"><h3>'+esc(exWeakName(w,curriculum))+'</h3><p>考卷錯 '+w.examQs.length+' 題（第 '+w.examQs.map(esc).join('、')+' 題）</p><span class="pill">'+esc(DIAG_CAUSE_NAME[w.cause]||DIAG_CAUSE_NAME.unknown)+'</span></article>').join('')+(weak.length?'<h3>要不要做一次檢定確認？</h3><button class="big" id="ex-make" disabled>要，幫'+esc(ctx.name)+'出檢定題（約扣 1 次）</button><button class="ghost" id="ex-later">先不要，之後再說</button>':'<p>這份考卷沒有同一類錯 2 題以上的地方，先不用做挑戰。</p>');
+  ui.body.innerHTML='<h3>共錯 '+total+' 題</h3><div class="causes" aria-label="錯因分布">'+Object.entries(DIAG_CAUSE_NAME).map(([k,label])=>'<div class="cz" data-cause="'+k+'"><span>'+esc(label)+'</span><span class="bar-track"><i style="width:'+((counts[k]||0)/Math.max(total,1)*100)+'%"></i></span><span data-count="'+(counts[k]||0)+'">'+(counts[k]||0)+' 題</span></div>').join('')+'</div>'+((ctx.units||[]).length?'<h3>錯題落在哪些單元</h3><ul class="ex-units">'+ctx.units.map(u=>'<li>'+esc(u.unit)+'：'+u.n+' 題</li>').join('')+'</ul>':'')+weak.map(w=>'<article class="weak"><h3>'+esc(exWeakName(w,curriculum))+'</h3><p>考卷錯 '+w.examQs.length+' 題（第 '+w.examQs.map(esc).join('、')+' 題）</p><span class="pill">'+esc(DIAG_CAUSE_NAME[w.cause]||DIAG_CAUSE_NAME.unknown)+'</span></article>').join('')+(weak.length?'<h3>要不要做一次檢定確認？</h3><button class="big" id="ex-make" disabled>要，幫'+esc(ctx.name)+'出檢定題（約扣 1 次）</button><button class="ghost" id="ex-later">先不要，之後再說</button>':(quick?'<p>這次沒有讀到答錯的題目，先不用做挑戰。</p>':'<p>這份考卷沒有同一類錯 2 題以上的地方，先不用做挑戰。</p>'));
   if(!weak.length)return;
   ui.body.querySelector('#ex-later').onclick=()=>{ui.msg.textContent='已存進'+ctx.name+'的'+DIAG_SUBJECT_NAME[ctx.exam.subject]+'紀錄。'};
   const make=ui.body.querySelector('#ex-make');make.onclick=()=>viewCheckPreview(null,ctx);
-  try{const quota=await parentCall('diag_quota');if(!ui.alive())return;make.disabled=quota.left<1;if(make.disabled)ui.msg.textContent='今天的次數用完了，明天再出題。'}catch(e){if(ui.alive())ui.msg.textContent=e.message||e.code||'送不出去，請再試一次。'}
+  try{const quota=await parentCall('diag_quota');if(!ui.alive())return;make.disabled=quota.left<1;if(make.disabled)ui.msg.textContent='今天的次數用完了，明天再出題。';else if(quick&&!ctx.noAuto)return viewCheckPreview(null,ctx)}catch(e){if(ui.alive())ui.msg.textContent=e.message||e.code||'送不出去，請再試一次。'}
 }
 async function viewCheckPreview(value,ctx){
   const ui=exReviewScreen('檢定題預覽');if(!ui)return;ui.msg.textContent='正在出題…';
@@ -5616,6 +5669,7 @@ async function viewCheckPreview(value,ctx){
     const groups=[...new Set(items.map(x=>x.weakKey))];
     ui.msg.textContent='已出好 '+items.length+' 題，交給'+ctx.name+'做';
     ui.body.innerHTML=groups.map(key=>{const group=items.filter(x=>x.weakKey===key),w=(ctx.weak||[]).find(w=>w.key===key);return '<section data-weak-group><h3>'+esc(exWeakName(w||{label:key},curriculum))+'</h3>'+[...new Set(group.map(x=>x.targetCode).filter(Boolean))].map(code=>'<p>範圍：'+esc(code)+' '+esc(math.find(x=>x.code===code)?.text||'')+'</p>').join('')+group.map(question).join('')+'</section>'}).join('')+(pending.length?'<section data-pending><h3>待確認</h3><p>這幾題沒通過驗算，不會出給孩子。</p>'+pending.map(p=>question(p.item||p)).join('')+'</section>':'')+'<p>'+DIAG_SOURCE+'</p><button class="big" id="ex-now">讓'+esc(ctx.name)+'現在做</button><button class="ghost" id="ex-home">放到'+esc(ctx.name)+'首頁，等一下做</button>';
+    if(ctx.exam.mode==='wrong'&&ctx.counts)ui.body.insertAdjacentHTML('afterbegin',exQuickSummary(ctx));
     const now=ui.body.querySelector('#ex-now');now.disabled=!items.length;
     now.onclick=async()=>{
       if(typeof viewCheck!=='function'){ui.msg.textContent='下一步畫面準備中';return}
@@ -5633,7 +5687,7 @@ async function viewCheckPreview(value,ctx){
       }catch(e){if(ui.alive()){ui.msg.textContent=e.message||e.code||'送不出去，請再試一次。';now.disabled=false}}
     };
     ui.body.querySelector('#ex-home').onclick=()=>{ui.msg.textContent='已放到'+ctx.name+'的首頁。'};
-  }catch(e){if(ui.alive()){ui.msg.textContent=e.message||e.code||'送不出去，請再試一次。';ui.body.innerHTML='<button class="ghost" id="ex-preview-retry">再試一次</button>';ui.body.querySelector('button').onclick=()=>viewCheckPreview(value,ctx)}}
+  }catch(e){if(ui.alive()){ui.msg.textContent=e.message||e.code||'送不出去，請再試一次。';ui.body.innerHTML=(ctx?.exam?.mode==='wrong'&&ctx.counts?exQuickSummary(ctx):'')+'<button class="ghost" id="ex-preview-retry">再試一次</button>';ui.body.querySelector('button').onclick=()=>viewCheckPreview(value,ctx)}}
 }
 
 function exJSON(value){return typeof value==='string'?JSON.parse(value):value}
@@ -5735,19 +5789,22 @@ function diagCauseCounts(items){
   }
   return out;
 }
-function pickWeak(items){
+// min：同一組至少幾題才算弱點。只拍錯題（快速分析）時題數少，1 題也算。
+function pickWeak(items,min){
+  min=min===1?1:2;
   let left=items.filter(x=>x.verdict==='ng'||x.verdict==='half');
-  const out=[],rank={tag:0,code:1,type:2};
+  const out=[],rank={tag:0,code:1,unit:2,type:3};
   while(out.length<3){
     const groups=new Map();
     for(const x of left){
       const keys=[];
       if(x.readTag&&x.readTag!=='unk')keys.push('tag:'+x.readTag);
       if(x.code&&x.code!=='unclassified')keys.push('code:'+x.code);
+      if(x.unit)keys.push('unit:'+x.unit);
       if(x.type)keys.push('type:'+x.type);
       for(const key of keys){if(!groups.has(key))groups.set(key,[]);groups.get(key).push(x);}
     }
-    const choices=[...groups].filter(([,xs])=>xs.length>=2).sort((a,b)=>b[1].length-a[1].length||rank[a[0].split(':')[0]]-rank[b[0].split(':')[0]]||(a[0]<b[0]?-1:a[0]>b[0]?1:0));
+    const choices=[...groups].filter(([,xs])=>xs.length>=min).sort((a,b)=>b[1].length-a[1].length||rank[a[0].split(':')[0]]-rank[b[0].split(':')[0]]||(a[0]<b[0]?-1:a[0]>b[0]?1:0));
     if(!choices.length)break;
     const [key,xs]=choices[0],value=key.slice(key.indexOf(':')+1),counts={concept:0,read:0,slip:0,unknown:0};
     for(const x of xs){let c=x.cause;if(!Object.prototype.hasOwnProperty.call(counts,c)||(c==='concept'&&x.parentConfirmed!==true&&x.parentEdited!==true))c='unknown';counts[c]++;}
@@ -5832,7 +5889,7 @@ function buildCheck(raw,ctx){
       }
     }
     if(options.length&&!options.includes(String(item.a).trim()))reason=reason||'答案不在選項中';
-    if(item.targetCode){
+    if(item.targetCode&&(ctx.whitelist||[]).length){   // 沒有課綱白名單的科目（國語、自然、社會）不檢查編碼
       const entry=(ctx.whitelist||[]).find(x=>x.code===item.targetCode),grade=codeGrade(item.targetCode);
       if(!entry||(grade!==null&&grade>ctx.grade)||entry.grade>ctx.grade)reason=reason||'編碼不在年級白名單';
     }

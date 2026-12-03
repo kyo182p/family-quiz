@@ -27,6 +27,11 @@ function build(options = {}) {
   for (const name of fs.readdirSync(path.join(root, 'data/curriculum')).filter(name => name.endsWith('.json'))) {
     fs.copyFileSync(path.join(root, 'data/curriculum', name), path.join(curriculum, name));
   }
+  const units = path.join(root, 'data/units');
+  if (fs.existsSync(units)) {
+    fs.mkdirSync(path.join(outDir, 'data/units'), {recursive:true});
+    for (const name of fs.readdirSync(units).filter(name => name.endsWith('.json'))) fs.copyFileSync(path.join(units, name), path.join(outDir, 'data/units', name));
+  }
   return outDir;
 }
 module.exports = {build};

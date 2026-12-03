@@ -20,6 +20,7 @@
     page.on('pageerror',error=>page.__errors.push(error.message));
     await page.route(/^https?:\/\//,route=>new URL(route.request().url()).origin === new URL(base).origin ? route.continue() : route.abort());
     await page.addInitScript(()=>{
+      localStorage.setItem('diag-mode','full');
       localStorage.setItem('tour-done',JSON.stringify(Object.fromEntries(
         ['lib','plant','mine','bank','upload','review','libBank','practice','feedback','analysis'].map(key=>[key,true])
       )));

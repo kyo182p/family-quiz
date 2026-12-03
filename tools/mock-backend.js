@@ -12,6 +12,7 @@
       if(mode==='diag-fail2'&&input.page===2)return {code:500,body:{}};
       result=JSON.parse(JSON.stringify(fixtures.page));
       result.items.forEach(x=>{x.q_no=String((input.page-1)*4+Number(x.q_no));});
+      if(input.units)result.items.forEach((x,i)=>{x.unit=String(input.units[i%input.units.length].no);});   // 快速分析：示範對應到課本單元
       if(mode==='diag-zero')result.items=[];
       if(mode==='diag-name')result.items[0].question_text+=' 姓名：虛構甲';
     }else if(prompt.startsWith('DIAG_VERIFY')){

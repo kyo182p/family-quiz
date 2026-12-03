@@ -1,0 +1,3283 @@
+[
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "life",
+  "publisher": "南一",
+  "grade": 1,
+  "word": "主題",
+  "units": [
+   {
+    "no": "1",
+    "title": "我上一年級了"
+   },
+   {
+    "no": "2",
+    "title": "認識校園"
+   },
+   {
+    "no": "3",
+    "title": "哇！好想吃"
+   },
+   {
+    "no": "4",
+    "title": "一起來閱讀"
+   },
+   {
+    "no": "5",
+    "title": "聲音好好玩"
+   },
+   {
+    "no": "6",
+    "title": "新的一年"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1496/views/5-1生活課程.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1420/views/5-1生活課程.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1607/views/5-1生活課程.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1460/views/5-1生活課程.pdf"
+  ],
+  "note": "彰化社頭、明湖、頂番、湖北、曉陽、豐崙、永豐等校（均標示南一版）一致；屏東 134615 未標版本但內容相同。草港國小（plans/1495）主題一寫成「我上一年級」（少「了」），其餘各校為「我上一年級了」，採多數。翰林一上主題一同名「我上一年級了」，但底下單元不同。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "life",
+  "publisher": "南一",
+  "grade": 2,
+  "word": "主題",
+  "units": [
+   {
+    "no": "1",
+    "title": "標誌與生活"
+   },
+   {
+    "no": "2",
+    "title": "吸住了"
+   },
+   {
+    "no": "3",
+    "title": "我愛泡泡"
+   },
+   {
+    "no": "4",
+    "title": "大樹"
+   },
+   {
+    "no": "5",
+    "title": "和風做朋友"
+   },
+   {
+    "no": "6",
+    "title": "冬天"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1566/views/5-2生活課程.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1515/views/5-2生活課程.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1439/views/5-2生活課程.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134615/134615_115_B-10_2A.pdf"
+  ],
+  "note": "彰化明聖、合興、寶山國小（均標示南一版）一致；屏東 134615 與南投鳳凰國小未標版本但內容相同。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "life",
+  "publisher": "康軒",
+  "grade": 1,
+  "word": "主題",
+  "units": [
+   {
+    "no": "1",
+    "title": "我上一年級"
+   },
+   {
+    "no": "2",
+    "title": "走，校園探索去"
+   },
+   {
+    "no": "3",
+    "title": "一起來玩吧"
+   },
+   {
+    "no": "4",
+    "title": "風兒吹過來"
+   },
+   {
+    "no": "5",
+    "title": "聽！那是什麼聲音"
+   },
+   {
+    "no": "6",
+    "title": "過年囉"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-10_1A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134612/134612_115_B-10_1A.pdf",
+   "https://course.tn.edu.tw/course/115E新南國小C5-1領域學習課程(調整)計畫普通班一年級生活071622066.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1571/views/5-1生活課程.pdf"
+  ],
+  "note": "屏東 134699、134612 與臺南新南國小（均標示康軒）完全一致。彰化 5 校（西港、福興、僑信、廣興、明聖，標示康軒版國小生活1上）前五主題相同，但第六主題只列到第二單元「團圓除夕夜」，沒有第三單元「快樂新年到」；此處依屏東、臺南計畫收錄，該單元請以課本目錄為準。unit 對應課本「主題」，lessons 對應主題下的「單元」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "life",
+  "publisher": "康軒",
+  "grade": 2,
+  "word": "主題",
+  "units": [
+   {
+    "no": "1",
+    "title": "防震小達人"
+   },
+   {
+    "no": "2",
+    "title": "光影好好玩"
+   },
+   {
+    "no": "3",
+    "title": "玩泡泡"
+   },
+   {
+    "no": "4",
+    "title": "學校附近"
+   },
+   {
+    "no": "5",
+    "title": "歲末傳溫情"
+   },
+   {
+    "no": "6",
+    "title": "米粒魔術師"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134633/134633_115_B-10_2A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134609/134609_115_B-10_2A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134655/134655_115_B-10_2A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134724/134724_115_B-10_2A.pdf"
+  ],
+  "note": "屏東 134633、134609（均標示康軒）一致；屏東 134655、134724、134755、134778、134698 與南投水尾國小未標版本但內容相同。標示康軒的來源都在屏東縣。134724 把 1-1 寫成「地震來了不慌」，應為漏字。unit 對應課本「主題」，lessons 對應「單元」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "life",
+  "publisher": "翰林",
+  "grade": 1,
+  "word": "主題",
+  "units": [
+   {
+    "no": "1",
+    "title": "我上一年級了"
+   },
+   {
+    "no": "2",
+    "title": "我的新學校"
+   },
+   {
+    "no": "3",
+    "title": "大樹高小花香"
+   },
+   {
+    "no": "4",
+    "title": "聲音的世界"
+   },
+   {
+    "no": "5",
+    "title": "玩具總動員"
+   },
+   {
+    "no": "6",
+    "title": "新年快樂"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/storage/24/115/5-1%E7%94%9F%E6%B4%BB%E8%AA%B2%E7%A8%8B.pdf/wma7bT85HQPbmm8z0wqNLAmeB9uD7w4KqrrT2un4.pdf",
+   "https://wces.tc.edu.tw/var/file/206/1206/img/2155/202703237.pdf"
+  ],
+  "note": "彰化信義國中小（115 學年度，標示翰林版）與臺中文昌國小 115 學年度一年級課程進度總表（未標版本）完全一致。只有一份來源明確標示翰林；第二來源是學校網站上的進度總表，不是縣市課程計畫平台。另有南投秀峰國小 114 學年度計畫內容相同（非 115，未列入 sources）。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "life",
+  "publisher": "翰林",
+  "grade": 2,
+  "word": "主題",
+  "units": [
+   {
+    "no": "1",
+    "title": "動物好朋友"
+   },
+   {
+    "no": "2",
+    "title": "和風做朋友"
+   },
+   {
+    "no": "3",
+    "title": "泡泡真有趣"
+   },
+   {
+    "no": "4",
+    "title": "學校附近"
+   },
+   {
+    "no": "5",
+    "title": "美麗的色彩"
+   },
+   {
+    "no": "6",
+    "title": "溫暖過冬天"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/storage/22/115/5-2%E7%94%9F%E6%B4%BB%E8%AA%B2%E7%A8%8B.pdf/mUSDZW2fZUrQyzBeQUHCLN49Baq42D5Bbyj1xX5i.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1546/views/5-2生活課程.pdf"
+  ],
+  "note": "彰化石牌、明禮國小（均 115 學年度、標示翰林版）一致。來源都在彰化縣。翰林與南一二上都有主題「和風做朋友」，翰林與康軒二上都有主題「學校附近」，對應時須先確認版本。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "南一",
+  "grade": 1,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "數到10"
+   },
+   {
+    "no": "2",
+    "title": "比長短"
+   },
+   {
+    "no": "3",
+    "title": "分與合"
+   },
+   {
+    "no": "4",
+    "title": "順序和多少"
+   },
+   {
+    "no": "5",
+    "title": "數到30"
+   },
+   {
+    "no": "6",
+    "title": "加一加"
+   },
+   {
+    "no": "7",
+    "title": "認識形狀"
+   },
+   {
+    "no": "8",
+    "title": "減一減與加減應用"
+   },
+   {
+    "no": "9",
+    "title": "讀鐘錶"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1443/views/5-1數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1627/views/5-1數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1463/views/5-1數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1617/views/5-1數學.pdf"
+  ],
+  "note": "彰化縣鹿港、文開、文祥、大同等七校（南一版）一致。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "南一",
+  "grade": 2,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "數到300"
+   },
+   {
+    "no": "2",
+    "title": "二位數的加減"
+   },
+   {
+    "no": "3",
+    "title": "幾公分"
+   },
+   {
+    "no": "4",
+    "title": "加減的關係與應用"
+   },
+   {
+    "no": "5",
+    "title": "容量"
+   },
+   {
+    "no": "6",
+    "title": "兩步驟的加減"
+   },
+   {
+    "no": "7",
+    "title": "2、5、4、8的乘法"
+   },
+   {
+    "no": "8",
+    "title": "幾時幾分"
+   },
+   {
+    "no": "9",
+    "title": "3、6、7、9的乘法"
+   },
+   {
+    "no": "10",
+    "title": "平面圖形"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1504/views/5-2數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1495/views/5-2數學.pdf"
+  ],
+  "note": "彰化縣南鎮、草港兩校（南一版）一致。兩份計畫都把「3、6、7、9的乘法」誤標為「第7單元」，但小節編號為9-1～9-5且排在第8、第10單元之間，此處列為第9單元。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "南一",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "數到10000"
+   },
+   {
+    "no": "2",
+    "title": "四位數的加減"
+   },
+   {
+    "no": "3",
+    "title": "乘法"
+   },
+   {
+    "no": "4",
+    "title": "幾毫米"
+   },
+   {
+    "no": "5",
+    "title": "角、正方形和長方形"
+   },
+   {
+    "no": "6",
+    "title": "除法"
+   },
+   {
+    "no": "7",
+    "title": "公升和毫升"
+   },
+   {
+    "no": "8",
+    "title": "分數"
+   },
+   {
+    "no": "9",
+    "title": "圓"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1398/views/5-3數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1418/views/5-3數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1621/views/5-3數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1554/views/5-3數學.pdf"
+  ],
+  "note": "彰化縣國聖、青山、秀水、大村等五校（南一版）一致。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "南一",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "一億以內的數"
+   },
+   {
+    "no": "2",
+    "title": "乘法"
+   },
+   {
+    "no": "3",
+    "title": "角度"
+   },
+   {
+    "no": "4",
+    "title": "除法"
+   },
+   {
+    "no": "5",
+    "title": "三角形"
+   },
+   {
+    "no": "6",
+    "title": "分數"
+   },
+   {
+    "no": "7",
+    "title": "數量關係"
+   },
+   {
+    "no": "8",
+    "title": "整數四則"
+   },
+   {
+    "no": "9",
+    "title": "小數"
+   },
+   {
+    "no": "10",
+    "title": "長度"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1471/views/5-4數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1398/views/5-4數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1463/views/5-4數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1503/views/5-4數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1621/views/5-4數學.pdf"
+  ],
+  "note": "彰化縣北斗、國聖、文祥、草湖四校（南一版）一致。差異：秀水國小計畫的第2單元列五個小節（2-3三位數乘以二位數、2-4乘數為三位數的乘法、2-5末位是0的乘法），其他四校皆為三個小節，採多數；若課本實際有2-4、2-5請以課本為準。加油小站的「魔數小偵探」在部分計畫寫成「魔術小偵探」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "南一",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "折線圖"
+   },
+   {
+    "no": "2",
+    "title": "因數和倍數"
+   },
+   {
+    "no": "3",
+    "title": "多邊形"
+   },
+   {
+    "no": "4",
+    "title": "擴分、約分和通分"
+   },
+   {
+    "no": "5",
+    "title": "線對稱圖形"
+   },
+   {
+    "no": "6",
+    "title": "異分母分數的加減"
+   },
+   {
+    "no": "7",
+    "title": "整數四則計算"
+   },
+   {
+    "no": "8",
+    "title": "平行四邊形、三角形和梯形的面積"
+   },
+   {
+    "no": "9",
+    "title": "時間的乘除"
+   },
+   {
+    "no": "10",
+    "title": "正方體和長方體"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1536/views/5-5數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1615/views/5-5數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1504/views/5-5數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1472/views/5-5數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1471/views/5-5數學.pdf"
+  ],
+  "note": "彰化縣育民、和美、南鎮、新民、北斗等六校（南一版）十個單元與小節一致。加油小站一的位置：五校排在第5單元後，北斗國小的計畫排在第2單元後，採多數。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "南一",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "質因數分解和短除法"
+   },
+   {
+    "no": "2",
+    "title": "分數的除法"
+   },
+   {
+    "no": "3",
+    "title": "小數的除法"
+   },
+   {
+    "no": "4",
+    "title": "圓周長和圓面積"
+   },
+   {
+    "no": "5",
+    "title": "比和比值"
+   },
+   {
+    "no": "6",
+    "title": "扇形的周長和面積"
+   },
+   {
+    "no": "7",
+    "title": "速率"
+   },
+   {
+    "no": "8",
+    "title": "數量關係"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1398/views/5-6數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1486/views/5-6數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1452/views/5-6數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1627/views/5-6數學.pdf"
+  ],
+  "note": "彰化縣國聖、建新、明正、文開四校（南一版）一致。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "康軒",
+  "grade": 1,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "10以內的數"
+   },
+   {
+    "no": "2",
+    "title": "比長短"
+   },
+   {
+    "no": "3",
+    "title": "排順序、比多少"
+   },
+   {
+    "no": "4",
+    "title": "分與合"
+   },
+   {
+    "no": "5",
+    "title": "方盒、圓罐、球"
+   },
+   {
+    "no": "6",
+    "title": "30以內的數"
+   },
+   {
+    "no": "7",
+    "title": "10以內的加法"
+   },
+   {
+    "no": "8",
+    "title": "10以內的減法"
+   },
+   {
+    "no": "9",
+    "title": "幾點鐘"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1545/views/5-1數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1460/views/5-1數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1611/views/5-1數學.pdf"
+  ],
+  "note": "彰化縣長安、湖東、僑信三校計畫一致，皆標示康軒版。小節在計畫中寫作「活動一～」；lessons.no 為活動序號。「數學好好玩」為非編號單元（no 為 null），依計畫順序排在所屬單元之後。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "康軒",
+  "grade": 2,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "200以內的數"
+   },
+   {
+    "no": "2",
+    "title": "二位數的直式加減"
+   },
+   {
+    "no": "3",
+    "title": "量長度"
+   },
+   {
+    "no": "4",
+    "title": "加減關係與應用"
+   },
+   {
+    "no": "5",
+    "title": "面積的大小比較"
+   },
+   {
+    "no": "6",
+    "title": "兩步驟的加減"
+   },
+   {
+    "no": "7",
+    "title": "2、5、4、8的乘法"
+   },
+   {
+    "no": "8",
+    "title": "幾時幾分"
+   },
+   {
+    "no": "9",
+    "title": "3、6、9、7的乘法"
+   },
+   {
+    "no": "10",
+    "title": "容量與重量"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1595/views/5-2數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1401/views/5-2數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1471/views/5-2數學.pdf"
+  ],
+  "note": "彰化縣埔心、新水兩校計畫（康軒版國小數學2上）單元與活動一致；北斗國小計畫的十個單元名稱亦一致。第八單元另附「數學小學堂：古代的計時工具」，未列為小節。lessons.no 為活動序號。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "康軒",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "10000以內的數"
+   },
+   {
+    "no": "2",
+    "title": "四位數的加減"
+   },
+   {
+    "no": "3",
+    "title": "毫米"
+   },
+   {
+    "no": "4",
+    "title": "乘法"
+   },
+   {
+    "no": "5",
+    "title": "角"
+   },
+   {
+    "no": "6",
+    "title": "面積"
+   },
+   {
+    "no": "7",
+    "title": "除法"
+   },
+   {
+    "no": "8",
+    "title": "公升和毫升"
+   },
+   {
+    "no": "9",
+    "title": "分數"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1565/views/5-3數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1421/views/5-3數學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134677/134677_115_B-04_3A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134617/134617_115_B-04_3A.pdf"
+  ],
+  "note": "彰化縣德興、大西兩校（標示康軒版國小數學3上）九個單元與活動一致。差異：彰化兩校（20週）第九單元只列到活動三；屏東縣多校計畫（21週，未標示出版社但單元內容完全相同）另列「活動四：分數的大小比較」，此處採四個活動。屏東134755一校在第七單元多列「1的除法」「認識奇數和偶數」，其他來源皆無，未採用。計畫中未列非編號單元。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "康軒",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "一億以內的數"
+   },
+   {
+    "no": "2",
+    "title": "整數的乘法"
+   },
+   {
+    "no": "3",
+    "title": "角度"
+   },
+   {
+    "no": "4",
+    "title": "整數的除法"
+   },
+   {
+    "no": "5",
+    "title": "公里"
+   },
+   {
+    "no": "6",
+    "title": "三角形"
+   },
+   {
+    "no": "7",
+    "title": "小數"
+   },
+   {
+    "no": "8",
+    "title": "整數四則計算"
+   },
+   {
+    "no": "9",
+    "title": "分數"
+   },
+   {
+    "no": "10",
+    "title": "統計圖"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1483/views/5-4數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1495/views/5-4數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1466/views/5-4數學.pdf"
+  ],
+  "note": "彰化縣大園、草港、富山三校（康軒版國小數學4上）一致。第六單元活動五，大園寫「全等圖形」，另兩校寫「全等圖形與全等三角形」，採後者。計畫中未列非編號單元。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "康軒",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "多位小數與加減"
+   },
+   {
+    "no": "2",
+    "title": "因數與公因數"
+   },
+   {
+    "no": "3",
+    "title": "倍數與公倍數"
+   },
+   {
+    "no": "4",
+    "title": "擴分、約分與通分"
+   },
+   {
+    "no": "5",
+    "title": "多邊形與扇形"
+   },
+   {
+    "no": "6",
+    "title": "異分母分數的加減"
+   },
+   {
+    "no": "7",
+    "title": "線對稱圖形"
+   },
+   {
+    "no": "8",
+    "title": "整數四則運算"
+   },
+   {
+    "no": "9",
+    "title": "面積"
+   },
+   {
+    "no": "10",
+    "title": "柱體、錐體和球"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1617/views/5-5數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1529/views/5-5數學.pdf"
+  ],
+  "note": "彰化縣伸港鄉大同、太平兩校（康軒版國小數學5上）一致。第八單元活動二，一校寫「多步驟問題解決」、一校寫「多步驟問題」。計畫中未列非編號單元。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "康軒",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "最大公因數與最小公倍數"
+   },
+   {
+    "no": "2",
+    "title": "分數除法"
+   },
+   {
+    "no": "3",
+    "title": "數量關係"
+   },
+   {
+    "no": "4",
+    "title": "小數除法"
+   },
+   {
+    "no": "5",
+    "title": "比與比值"
+   },
+   {
+    "no": "6",
+    "title": "圓周長與扇形周長"
+   },
+   {
+    "no": "7",
+    "title": "圓面積與扇形面積"
+   },
+   {
+    "no": "8",
+    "title": "認識速率"
+   },
+   {
+    "no": "9",
+    "title": "放大圖、縮圖與比例尺"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1471/views/5-6數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1443/views/5-6數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1445/views/5-6數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1611/views/5-6數學.pdf"
+  ],
+  "note": "彰化縣北斗、鹿港、線西、僑信四校（康軒版）九個單元一致。差異：第九單元「活動三：比例尺」只有僑信國小的計畫列出，其他三校只列到活動二（可能因週次較少而省略）；單元名稱含比例尺，故保留，但此小節僅單一來源。計畫中未列非編號單元。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "翰林",
+  "grade": 1,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "10以內的數"
+   },
+   {
+    "no": "2",
+    "title": "比長短"
+   },
+   {
+    "no": "3",
+    "title": "順序與多少"
+   },
+   {
+    "no": "4",
+    "title": "分與合"
+   },
+   {
+    "no": "5",
+    "title": "認識形狀"
+   },
+   {
+    "no": "6",
+    "title": "10以內的加法"
+   },
+   {
+    "no": "7",
+    "title": "10以內的減法"
+   },
+   {
+    "no": "8",
+    "title": "30以內的數"
+   },
+   {
+    "no": "9",
+    "title": "時間"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1532/views/5-1數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1419/views/5-1數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1402/views/5-1數學.pdf"
+  ],
+  "note": "彰化縣靜修、和仁、曉陽三校（翰林版）一致。每單元末另有「練習園地」，未列為小節。和仁國小計畫未列學習加油讚（二）與數學園地，其他兩校有列。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "翰林",
+  "grade": 2,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "200以內的數"
+   },
+   {
+    "no": "2",
+    "title": "二位數的加減法"
+   },
+   {
+    "no": "3",
+    "title": "認識公分"
+   },
+   {
+    "no": "4",
+    "title": "加減應用"
+   },
+   {
+    "no": "5",
+    "title": "容量"
+   },
+   {
+    "no": "6",
+    "title": "加減兩步驟"
+   },
+   {
+    "no": "7",
+    "title": "乘法(一)"
+   },
+   {
+    "no": "8",
+    "title": "時間"
+   },
+   {
+    "no": "9",
+    "title": "乘法(二)"
+   },
+   {
+    "no": "10",
+    "title": "面的大小比較"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1452/views/5-2數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1470/views/5-2數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1546/views/5-2數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1415/views/5-2數學.pdf"
+  ],
+  "note": "彰化縣明正、南興、明禮、村上四校（翰林版）一致。每單元末另有「練習園地」，未列為小節。遊戲名稱（烏龜快跑、賓果遊戲）只有兩校計畫寫出。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "翰林",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "10000以內的數"
+   },
+   {
+    "no": "2",
+    "title": "10000以內的加減"
+   },
+   {
+    "no": "3",
+    "title": "毫米與數線"
+   },
+   {
+    "no": "4",
+    "title": "乘法"
+   },
+   {
+    "no": "5",
+    "title": "角與形狀"
+   },
+   {
+    "no": "6",
+    "title": "除法"
+   },
+   {
+    "no": "7",
+    "title": "公斤與公克"
+   },
+   {
+    "no": "8",
+    "title": "分數"
+   },
+   {
+    "no": "9",
+    "title": "列表與規律"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-3數學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1606/views/5-3數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1471/views/5-3數學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134655/134655_115_B-04_3A.pdf"
+  ],
+  "note": "彰化縣溪州、北斗等三校（翰林版）一致。每單元末另有「練習園地」，未列為小節。數學園地的四個項目名稱只出現在屏東縣134655一校的計畫（該計畫未標示出版社，但單元內容與翰林版完全相同）。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "翰林",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "一億以內的數"
+   },
+   {
+    "no": "2",
+    "title": "乘法"
+   },
+   {
+    "no": "3",
+    "title": "角度"
+   },
+   {
+    "no": "4",
+    "title": "假分數與帶分數"
+   },
+   {
+    "no": "5",
+    "title": "公里"
+   },
+   {
+    "no": "6",
+    "title": "除法"
+   },
+   {
+    "no": "7",
+    "title": "三角形與全等"
+   },
+   {
+    "no": "8",
+    "title": "兩步驟問題與併式"
+   },
+   {
+    "no": "9",
+    "title": "二位小數"
+   },
+   {
+    "no": "10",
+    "title": "統計圖表"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1553/views/5-4數學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134655/134655_115_B-04_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134659/134659_115_B-04_4A.pdf"
+  ],
+  "note": "標示「翰林版」的來源只有彰化縣育英國小一份；屏東縣134655、134659兩校計畫未標示出版社，但十個單元與小節完全相同，作為內容比對來源。學習加油讚、遊戲中學數學的位置依屏東兩校的週次順序（彰化那份的位置讀取時不明確）。每單元末另有「練習園地」，未列為小節。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "翰林",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "折線圖"
+   },
+   {
+    "no": "2",
+    "title": "倍數與因數"
+   },
+   {
+    "no": "3",
+    "title": "平面圖形"
+   },
+   {
+    "no": "4",
+    "title": "公倍數與公因數"
+   },
+   {
+    "no": "5",
+    "title": "立體形體"
+   },
+   {
+    "no": "6",
+    "title": "整數四則運算"
+   },
+   {
+    "no": "7",
+    "title": "擴、約分與加減"
+   },
+   {
+    "no": "8",
+    "title": "面積"
+   },
+   {
+    "no": "9",
+    "title": "乘以幾分之一"
+   },
+   {
+    "no": "10",
+    "title": "扇形"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1527/views/5-5數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1444/views/5-5數學.pdf"
+  ],
+  "note": "彰化縣源泉、二林兩校（翰林版）十個單元與小節一致。每單元末另有「練習園地」，未列為小節。第二個「工作中的數學」在計畫中寫作「工作中學數學（二）」。學習加油讚（二）與數學園地只有二林國小計畫列出。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "math",
+  "publisher": "翰林",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "最大公因數與最小公倍數"
+   },
+   {
+    "no": "2",
+    "title": "分數除法"
+   },
+   {
+    "no": "3",
+    "title": "小數除法"
+   },
+   {
+    "no": "4",
+    "title": "比與比值"
+   },
+   {
+    "no": "5",
+    "title": "兩量關係"
+   },
+   {
+    "no": "6",
+    "title": "圓周長與扇形周長"
+   },
+   {
+    "no": "7",
+    "title": "放大、縮小與比例尺"
+   },
+   {
+    "no": "8",
+    "title": "怎樣解題"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1410/views/5-6數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1466/views/5-6數學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1620/views/5-6數學.pdf"
+  ],
+  "note": "彰化縣芬園、富山、湖南三校（翰林版）八個單元與小節一致。每單元末另有「練習園地」，未列為小節。看繪本學數學在兩校計畫寫為《黃金φ學園的神祕密碼》《妙廚師丘依斯》；數學園地項目富山國小未列。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "南一",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "認識植物"
+   },
+   {
+    "no": "2",
+    "title": "空氣和水"
+   },
+   {
+    "no": "3",
+    "title": "認識動物"
+   },
+   {
+    "no": "4",
+    "title": "磁鐵"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1615/views/5-3自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1521/views/5-3自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1407/views/5-3自然科學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1611/views/5-3自然科學.pdf"
+  ],
+  "note": "彰化和美、海埔、大成、僑信國小（均標示南一版）一致。四個來源都在彰化縣。海埔國小第 8 週把 2-2 簡寫為「空氣和水的壓縮」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "南一",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "地球的夥伴—日月星辰"
+   },
+   {
+    "no": "2",
+    "title": "水中世界"
+   },
+   {
+    "no": "3",
+    "title": "光和能源"
+   },
+   {
+    "no": "4",
+    "title": "電路好好玩"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1440/views/5-4自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1460/views/5-4自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1403/views/5-4自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1521/views/5-4自然科學.pdf"
+  ],
+  "note": "彰化南州、湖東、潮洋、海埔、永樂、大嘉國小（均標示南一版）一致。來源都在彰化縣。西港國小（plans/1571）把 4-2 寫成「電路的串聯與並聯」，其餘 6 校為「和」，採多數。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "南一",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "太陽與光"
+   },
+   {
+    "no": "2",
+    "title": "植物世界"
+   },
+   {
+    "no": "3",
+    "title": "水溶液"
+   },
+   {
+    "no": "4",
+    "title": "力與運動"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1394/views/5-5自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1504/views/5-5自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1471/views/5-5自然科學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1594/views/5-5自然科學.pdf"
+  ],
+  "note": "彰化後寮、南鎮、北斗、豐崙、僑愛國小（均標示南一版）一致。來源都在彰化縣。第一單元只有 2 個小節。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "南一",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "多樣的天氣變化"
+   },
+   {
+    "no": "2",
+    "title": "熱對物質的影響"
+   },
+   {
+    "no": "3",
+    "title": "變動的大地"
+   },
+   {
+    "no": "4",
+    "title": "奇妙的電磁世界"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1532/views/5-6自然科學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134724/134724_115_B-06_6A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134700/134700_115_B-06_6A.pdf"
+  ],
+  "note": "彰化 plans/1532（標示南一版）與屏東 134724、134700（未標版本）單元與小節完全一致。只有一份來源明確標示南一。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "康軒",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "多采多姿的植物"
+   },
+   {
+    "no": "2",
+    "title": "生活中的力"
+   },
+   {
+    "no": "3",
+    "title": "奇妙的空氣"
+   },
+   {
+    "no": "4",
+    "title": "廚房裡的科學"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134633/134633_115_B-06_3A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-06_3A.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1549/views/5-3自然科學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1581/views/5-3自然科學.pdf"
+  ],
+  "note": "屏東 2 校、彰化 3 校（東和、舊館、湖北）及南投敦和國小計畫均標示康軒且完全一致。lessons 為「活動一～三」；彰化計畫另有子活動（如 1-1 校園大探索、1-2 植物的身體）未收錄。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "康軒",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "地表的靜與動"
+   },
+   {
+    "no": "2",
+    "title": "水生生物與環境"
+   },
+   {
+    "no": "3",
+    "title": "有趣的聲光現象"
+   },
+   {
+    "no": "4",
+    "title": "好玩的電路"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1581/views/5-4自然科學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134698/134698_115_B-06_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134702/134702_115_B-06_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134724/134724_115_B-06_4A.pdf"
+  ],
+  "note": "彰化舊館國小（標示康軒版國小自然科學4上）與屏東 134698（標示康軒）一致；屏東 134702、134724、134615 未標版本但內容相同。lessons 為「活動一～三」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "康軒",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "動物世界"
+   },
+   {
+    "no": "2",
+    "title": "探索聲光世界"
+   },
+   {
+    "no": "3",
+    "title": "神祕的天空"
+   },
+   {
+    "no": "4",
+    "title": "燃燒與生鏽"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134698/134698_115_B-06_5A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-06_5A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134724/134724_115_B-06_5A.pdf"
+  ],
+  "note": "屏東 134698、134699 均標示康軒且一致；134724 未標版本但內容相同。三個來源都在屏東縣，未取得彰化的康軒五上計畫。lessons 為「活動一～三」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "康軒",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "探索天氣的變化"
+   },
+   {
+    "no": "2",
+    "title": "水溶液"
+   },
+   {
+    "no": "3",
+    "title": "動物大解密"
+   },
+   {
+    "no": "4",
+    "title": "電磁作用"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134698/134698_115_B-06_6A.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1640/views/5-6自然科學.pdf"
+  ],
+  "note": "屏東 134698（標示康軒）與彰化三民國小（標示康軒版國小自然科學6上）一致。lessons 為「活動一～三」；彰化計畫另有子活動（如 1-1、1-2）未收錄。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "翰林",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "植物大發現"
+   },
+   {
+    "no": "2",
+    "title": "磁鐵好好玩"
+   },
+   {
+    "no": "3",
+    "title": "風與空氣"
+   },
+   {
+    "no": "4",
+    "title": "奇妙的溶解"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1553/views/5-3自然科學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1396/views/5-3自然科學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134657/134657_115_B-06_3A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134702/134702_115_B-06_3A.pdf"
+  ],
+  "note": "彰化育英、白沙國小（均標示翰林版）一致；屏東 134657、134702 未標版本但內容相同。部分計畫第 20 週把第四單元誤標為「二、奇妙的溶解」，屬計畫筆誤；彰化僑義國小（plans/1454）讀到的內容缺 4-3「溶解的應用」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "翰林",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "閃亮的天空"
+   },
+   {
+    "no": "2",
+    "title": "水域環境"
+   },
+   {
+    "no": "3",
+    "title": "物質變變變"
+   },
+   {
+    "no": "4",
+    "title": "聲光世界真有趣"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1611/views/5-4自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1435/views/5-4自然科學.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1420/views/5-4自然科學.pdf"
+  ],
+  "note": "彰化僑信、中興、明湖國小（均標示翰林版）一致。三個來源都在彰化縣。lessons 為各單元下的小節（1、2、3…）；計畫內更細的「活動一、二…」編號有重複或跳號，未收錄。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "翰林",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "太陽的祕密"
+   },
+   {
+    "no": "2",
+    "title": "千變萬化的植物"
+   },
+   {
+    "no": "3",
+    "title": "奇妙的水溶液"
+   },
+   {
+    "no": "4",
+    "title": "力與運動"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1624/views/5-5自然科學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134655/134655_115_B-06_5A.pdf"
+  ],
+  "note": "彰化華南國小（標示翰林版）與屏東 134655（未標版本）單元與小節完全一致。只有一份來源明確標示翰林。lessons 為小節；更細的活動未收錄。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "sci",
+  "publisher": "翰林",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "熱的影響與傳播"
+   },
+   {
+    "no": "2",
+    "title": "多變的天氣"
+   },
+   {
+    "no": "3",
+    "title": "發現大地的奧祕"
+   },
+   {
+    "no": "4",
+    "title": "電磁與生活"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1400/views/5-6自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1553/views/5-6自然科學.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1569/views/5-6自然科學.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134655/134655_115_B-06_6A.pdf"
+  ],
+  "note": "彰化靜修、育英、花壇國小（均標示翰林版）一致；屏東 134655 未標版本但內容相同。lessons 為小節；更細的活動未收錄。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "南一",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "我的新學習"
+   },
+   {
+    "no": "2",
+    "title": "學校生活"
+   },
+   {
+    "no": "3",
+    "title": "我的家庭"
+   },
+   {
+    "no": "4",
+    "title": "與人共好"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1507/views/5-3社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1570/views/5-3社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1420/views/5-3社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1435/views/5-3社會.pdf"
+  ],
+  "note": "彰化多校（皆標示南一版）完全一致；屏東三校未標版本的計畫內容相同。各單元另有未編號的〈玩探究①~④〉（認識新同學，我可以追問……／解決班級事務，我可以問……／守護居家安全，我可以問……／建立好關係，我可以問……），四個單元之後有未編號的「〈探究〉我可以學更多」（圖書館尋寶、問問題找答案）。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "南一",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "交通與訊息"
+   },
+   {
+    "no": "2",
+    "title": "地圖上的家鄉"
+   },
+   {
+    "no": "3",
+    "title": "認識家鄉景觀"
+   },
+   {
+    "no": "4",
+    "title": "家鄉的節慶"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1472/views/5-4社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1497/views/5-4社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1440/views/5-4社會.pdf"
+  ],
+  "note": "彰化三校（皆標示南一版）完全一致；屏東兩校未標版本的計畫內容相同。各單元另有未編號的〈玩探究〉（眼見為憑？分辨真假訊息／善用地圖探究家鄉／寫在牆上的故事／尋找生活中的節慶），四個單元之後有未編號的「〔探究〕家鄉的生活」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "南一",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "臺灣！我來了"
+   },
+   {
+    "no": "2",
+    "title": "島嶼上的生活樣貌"
+   },
+   {
+    "no": "3",
+    "title": "臺灣的物產資源"
+   },
+   {
+    "no": "4",
+    "title": "看見福爾摩沙"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1435/views/5-5社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1458/views/5-5社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1540/views/5-5社會.pdf"
+  ],
+  "note": "彰化三校（皆標示南一版）完全一致；屏東一校未標版本的計畫內容相同。各單元另有未編號的〈探究實作〉，四個單元之後有未編號的「〔探究〕發現臺灣之美」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "南一",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "日本統治下的臺灣社會"
+   },
+   {
+    "no": "2",
+    "title": "邁向民主社會"
+   },
+   {
+    "no": "3",
+    "title": "戰後臺灣的經濟與城鄉發展"
+   },
+   {
+    "no": "4",
+    "title": "臺灣進行式"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1570/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1472/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1435/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1622/views/5-6社會.pdf"
+  ],
+  "note": "彰化多校（皆標示南一版）一致；唯一出入：彰化1577的計畫把2-2寫成「民主國家的運作方式」，其餘五份皆為「民主國家的運作」。各單元另有未編號的〈探究實作〉，四個單元之後有未編號的「〔探究〕我的生活圈」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "康軒",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "我的家庭"
+   },
+   {
+    "no": "2",
+    "title": "學習與成長"
+   },
+   {
+    "no": "3",
+    "title": "班級與我"
+   },
+   {
+    "no": "4",
+    "title": "學校與我"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134633/134633_115_B-05_3A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-05_3A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134700/134700_115_B-05_3A.pdf"
+  ],
+  "note": "三校計畫（皆標示康軒）完全一致。四個單元之後另有未編號的「主題探究與實作單元：讓班級更美好」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "康軒",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "家鄉的自然環境"
+   },
+   {
+    "no": "2",
+    "title": "家鄉的傳統住屋與器物"
+   },
+   {
+    "no": "3",
+    "title": "家鄉的傳統信仰與老街"
+   },
+   {
+    "no": "4",
+    "title": "家鄉的作息、節慶與節日"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134700/134700_115_B-05_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-05_4A.pdf"
+  ],
+  "note": "兩校計畫（皆標示康軒）完全一致。四個單元之後另有未編號的「主題探究與實作單元：介紹家鄉有方法」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "康軒",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "臺灣我的家"
+   },
+   {
+    "no": "2",
+    "title": "臺灣的自然環境與生活"
+   },
+   {
+    "no": "3",
+    "title": "尋根探源話臺灣"
+   },
+   {
+    "no": "4",
+    "title": "大航海時代的臺灣"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.cp.ptc.edu.tw/storage/134699/134699_115_B-05_5A.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1581/views/5-5社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1421/views/5-5社會.pdf"
+  ],
+  "note": "屏東一校、彰化兩校（皆標示康軒）完全一致；另有三份未標版本的屏東計畫內容相同。四個單元之後另有未編號的「主題探究與實作單元：守護臺灣最美的風景」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "康軒",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "民主政治的發展"
+   },
+   {
+    "no": "2",
+    "title": "社會變遷下的個人發展與族群文化"
+   },
+   {
+    "no": "3",
+    "title": "戰後經濟發展、轉型與生活"
+   },
+   {
+    "no": "4",
+    "title": "臺灣的城鄉與區域發展"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1611/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1496/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1495/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1526/views/5-6社會.pdf"
+  ],
+  "note": "彰化多校（皆標示康軒版國小社會6上）完全一致；來源都在彰化縣，未取得屏東縣的康軒六上計畫。四個單元之後另有未編號的「主題探究與實作單元：臺灣向前行」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "翰林",
+  "grade": 3,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "升上三年級的新學習"
+   },
+   {
+    "no": "2",
+    "title": "校園規範和班級自治"
+   },
+   {
+    "no": "3",
+    "title": "我的校園和家庭生活"
+   },
+   {
+    "no": "4",
+    "title": "健康成長的快樂童年"
+   },
+   {
+    "no": "5",
+    "title": "打造更美好的班級"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1496/views/5-3社會.pdf",
+   "https://jmps.ntct.edu.tw/var/file/148/1148/img/5723/180533637.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134695/134695_115_B-05_3A.pdf"
+  ],
+  "note": "彰化一校標示翰林版；南投久美國小與屏東一校的計畫未寫版本但內容完全相同。標示版本的來源只有一份。第五單元為探究實作單元，計畫未列課次。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "翰林",
+  "grade": 4,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "家鄉的地圖與運用"
+   },
+   {
+    "no": "2",
+    "title": "家鄉的地形與氣候"
+   },
+   {
+    "no": "3",
+    "title": "家鄉的人口與生活"
+   },
+   {
+    "no": "4",
+    "title": "家鄉的多元文化"
+   },
+   {
+    "no": "5",
+    "title": "家鄉的節慶與禮俗"
+   },
+   {
+    "no": "6",
+    "title": "家鄉故事導覽員"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1625/views/5-4社會.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134609/134609_115_B-05_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134615/134615_115_B-05_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134677/134677_115_B-05_4A.pdf"
+  ],
+  "note": "彰化一校標示翰林版；屏東三校計畫未寫版本但內容完全相同。標示版本的來源只有一份。第六單元為探究實作單元，計畫未列課次。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "翰林",
+  "grade": 5,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "臺灣的位置與先民足跡"
+   },
+   {
+    "no": "2",
+    "title": "臺灣登上國際舞臺"
+   },
+   {
+    "no": "3",
+    "title": "成為清帝國的領土"
+   },
+   {
+    "no": "4",
+    "title": "土地的利用與變遷"
+   },
+   {
+    "no": "5",
+    "title": "製作小書看見臺灣"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1615/views/5-5社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1600/views/5-5社會.pdf"
+  ],
+  "note": "彰化兩校（皆標示翰林）完全一致，也與114學年度嘉義縣一份翰林版計畫相同。注意：屏東一校未標版本的115計畫（https://www.cp.ptc.edu.tw/storage/134681/134681_115_B-05_5A.pdf）單元名相同但課名有出入（1-2「史前人們如何善用環境資源生活？」、1-3「原住民族如何與自然共存？」、3-1「清帝國在臺灣的統治有何轉變？」、另有「西方人來臺帶來哪些影響？」），且該檔課號有重複，無法判定是舊版還是115改版，考卷若出現這些課名請人工確認。第五單元為探究實作單元，未列課次。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "soc",
+  "publisher": "翰林",
+  "grade": 6,
+  "word": "單元",
+  "units": [
+   {
+    "no": "1",
+    "title": "戰後經濟發展與轉型"
+   },
+   {
+    "no": "2",
+    "title": "消費選擇與理財規劃"
+   },
+   {
+    "no": "3",
+    "title": "生活中的各種規範"
+   },
+   {
+    "no": "4",
+    "title": "科技的發展與新規範"
+   },
+   {
+    "no": "5",
+    "title": "四角辯論會"
+   }
+  ],
+  "verified": false,
+  "sources": [
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1396/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1615/views/5-6社會.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134778/134778_115_B-05_6A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134710/134710_115_B-05_6A.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1624/views/5-6社會.pdf",
+   "https://www.curriculum.chc.edu.tw/years/115/plans/1617/views/5-6社會.pdf"
+  ],
+  "note": "115學年度的翰林六上計畫出現兩種不同目錄，無法從課程計畫判定哪一種是實際課本，務必對照課本目錄。units 採用多數版本（彰化1396、1615標示翰林；屏東134778、134710及南投社寮、敦和國小未標版本，共六校；其中1615的第一單元只列出兩課）。另一種版本（彰化1624、1617，皆標示翰林版）單元順序與課名都不同：第一單元 消費選擇與理財規劃（1 消費如何聰明選擇並守護權益？／2 為什麼要理財規劃與評估風險？）；第二單元 經濟轉型與生活轉變（1 政府如何穩定戰後的社會發展？／2 公共建設為何會改變生活型態？／3 臺灣為什麼能成為世界的科技島？）；第三單元 迎向科技發展新挑戰（1 資訊科技如何改變生活帶來挑戰？／2 能源科技如何兼顧用電與環保？／3 生物科技為什麼需要規範管理？）；第四單元 生活中的規範與運作（1 規範如何維持秩序並守護權益？／2 民主社會是如何運作與維繫？）；第五單元 四角辯論會。114學年度的翰林六上是另一套六單元舊目錄，與兩者皆不同，表示115為改版年。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "南一",
+  "grade": 1,
+  "word": "課",
+  "units": [
+   {
+    "no": "A1",
+    "title": "首冊第 1 課 踢踏踢"
+   },
+   {
+    "no": "A2",
+    "title": "首冊第 2 課 木馬"
+   },
+   {
+    "no": "A3",
+    "title": "首冊第 3 課 晚安"
+   },
+   {
+    "no": "A4",
+    "title": "首冊第 4 課 紙飛機"
+   },
+   {
+    "no": "A5",
+    "title": "首冊第 5 課 好漂亮"
+   },
+   {
+    "no": "A6",
+    "title": "首冊第 6 課 剪刀石頭布"
+   },
+   {
+    "no": "A7",
+    "title": "首冊第 7 課 不來梅樂隊"
+   },
+   {
+    "no": "A8",
+    "title": "首冊第 8 課 小蝌蚪找媽媽"
+   },
+   {
+    "no": "A9",
+    "title": "首冊第 9 課 動物狂歡節"
+   },
+   {
+    "no": "1",
+    "title": "小船"
+   },
+   {
+    "no": "2",
+    "title": "印手印"
+   },
+   {
+    "no": "3",
+    "title": "吹泡泡"
+   },
+   {
+    "no": "4",
+    "title": "你好"
+   },
+   {
+    "no": "5",
+    "title": "外星人"
+   },
+   {
+    "no": "6",
+    "title": "小金魚"
+   },
+   {
+    "no": "7",
+    "title": "紅紅的春"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1594/views/5-1國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1586/views/5-1國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1454/views/5-1國語文.pdf"
+  ],
+  "note": "三校一致。一上分首冊與第一冊，課次與單元編號在第一冊重新從1起算，以 book 欄區分。另一校（plans/1439）首冊第一課寫成「踢踏」，研判為漏字。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "南一",
+  "grade": 2,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "打招呼"
+   },
+   {
+    "no": "2",
+    "title": "爬梯子"
+   },
+   {
+    "no": "3",
+    "title": "勇氣樹"
+   },
+   {
+    "no": "4",
+    "title": "一天的時間"
+   },
+   {
+    "no": "5",
+    "title": "小書蟲"
+   },
+   {
+    "no": "6",
+    "title": "從自己開始"
+   },
+   {
+    "no": "7",
+    "title": "等兔子來撞樹"
+   },
+   {
+    "no": "8",
+    "title": "角和腳"
+   },
+   {
+    "no": "9",
+    "title": "赤腳國王"
+   },
+   {
+    "no": "10",
+    "title": "去農場玩"
+   },
+   {
+    "no": "11",
+    "title": "幸福湯圓"
+   },
+   {
+    "no": "12",
+    "title": "到野外上課"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1443/views/5-2國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1617/views/5-2國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1531/views/5-2國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1510/views/5-2國語文.pdf"
+  ],
+  "note": "四校一致。課程計畫未列閱讀類篇名。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "南一",
+  "grade": 3,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "你好，新朋友"
+   },
+   {
+    "no": "2",
+    "title": "我們的約定"
+   },
+   {
+    "no": "3",
+    "title": "下課十分鐘"
+   },
+   {
+    "no": "4",
+    "title": "一顆黑點"
+   },
+   {
+    "no": "5",
+    "title": "火大了"
+   },
+   {
+    "no": "6",
+    "title": "我該怎麼辦？"
+   },
+   {
+    "no": "7",
+    "title": "最年輕的奶奶"
+   },
+   {
+    "no": "8",
+    "title": "魔「髮」哥哥"
+   },
+   {
+    "no": "9",
+    "title": "穿白袍的醫生伯伯"
+   },
+   {
+    "no": "10",
+    "title": "哎呀！誤會大了"
+   },
+   {
+    "no": "11",
+    "title": "石虎的告白"
+   },
+   {
+    "no": "12",
+    "title": "昆蟲的保命妙招"
+   }
+  ],
+  "verified": false,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1432/views/5-3國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1495/views/5-3國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1510/views/5-3國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1622/views/5-3國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1471/views/5-3國語文.pdf"
+  ],
+  "note": "單元與課次五校完全一致，唯第十二課課名待確認：五份計畫的課名欄都印成「昆蟲的命妙招」（應是出版社範本漏字），學習目標寫「昆蟲的各種保命方法」；此處依文意填「昆蟲的保命妙招」，未經正式來源逐字證實，請對照課本。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "南一",
+  "grade": 4,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "窗口邊的臺灣欒樹"
+   },
+   {
+    "no": "2",
+    "title": "奶奶的排骨粥"
+   },
+   {
+    "no": "3",
+    "title": "充滿希望的五味屋"
+   },
+   {
+    "no": "4",
+    "title": "玉山之歌"
+   },
+   {
+    "no": "5",
+    "title": "高舉臺灣之光"
+   },
+   {
+    "no": "6",
+    "title": "臺灣的驕傲"
+   },
+   {
+    "no": "7",
+    "title": "到此「藝」遊"
+   },
+   {
+    "no": "8",
+    "title": "四季的頭髮"
+   },
+   {
+    "no": "9",
+    "title": "阿白觀察記"
+   },
+   {
+    "no": "10",
+    "title": "老鼠嫁女兒"
+   },
+   {
+    "no": "11",
+    "title": "豆粥婆婆"
+   },
+   {
+    "no": "12",
+    "title": "戴斗笠的地藏"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1474/views/5-4國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1510/views/5-4國語文.pdf"
+  ],
+  "note": "兩校一致。兩篇讀寫練功房的篇名在課程計畫中沒有寫出。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "南一",
+  "grade": 5,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "幸福筆記本"
+   },
+   {
+    "no": "2",
+    "title": "做人做事做長久"
+   },
+   {
+    "no": "3",
+    "title": "孔雀錯了"
+   },
+   {
+    "no": "4",
+    "title": "特別的海"
+   },
+   {
+    "no": "5",
+    "title": "漫遊花東"
+   },
+   {
+    "no": "6",
+    "title": "護送螃蟹過馬路"
+   },
+   {
+    "no": "7",
+    "title": "高第的魔法建築"
+   },
+   {
+    "no": "8",
+    "title": "嘗嘗我的家鄉味"
+   },
+   {
+    "no": "9",
+    "title": "小小力量將世界照亮"
+   },
+   {
+    "no": "10",
+    "title": "男生說，女生說"
+   },
+   {
+    "no": "11",
+    "title": "耶誕禮物"
+   },
+   {
+    "no": "12",
+    "title": "漫遊詩情"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1464/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1624/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1627/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1617/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1581/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1425/views/5-5國語文.pdf"
+  ],
+  "note": "六校一致（第九冊）。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "南一",
+  "grade": 6,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "在天晴了的時候"
+   },
+   {
+    "no": "2",
+    "title": "珍珠鳥"
+   },
+   {
+    "no": "3",
+    "title": "客至"
+   },
+   {
+    "no": "4",
+    "title": "贏得喝采的輸家"
+   },
+   {
+    "no": "5",
+    "title": "哇！原來如此"
+   },
+   {
+    "no": "6",
+    "title": "登月先鋒"
+   },
+   {
+    "no": "7",
+    "title": "明智的抉擇"
+   },
+   {
+    "no": "8",
+    "title": "飢渴好「火」伴"
+   },
+   {
+    "no": "9",
+    "title": "火燒連環船"
+   },
+   {
+    "no": "10",
+    "title": "戲術"
+   },
+   {
+    "no": "11",
+    "title": "紀念照"
+   },
+   {
+    "no": "12",
+    "title": "少年筆耕"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1472/views/5-6國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1495/views/5-6國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1422/views/5-6國語文.pdf"
+  ],
+  "note": "三校一致。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "康軒",
+  "grade": 1,
+  "word": "課",
+  "units": [
+   {
+    "no": "A1",
+    "title": "首冊第 1 課 貓咪"
+   },
+   {
+    "no": "A2",
+    "title": "首冊第 2 課 鵝寶寶"
+   },
+   {
+    "no": "A3",
+    "title": "首冊第 3 課 河馬和河狸"
+   },
+   {
+    "no": "A4",
+    "title": "首冊第 4 課 笑嘻嘻"
+   },
+   {
+    "no": "A5",
+    "title": "首冊第 5 課 翹翹板"
+   },
+   {
+    "no": "A6",
+    "title": "首冊第 6 課 謝謝老師"
+   },
+   {
+    "no": "A7",
+    "title": "首冊第 7 課 龜兔賽跑"
+   },
+   {
+    "no": "A8",
+    "title": "首冊第 8 課 拔蘿蔔"
+   },
+   {
+    "no": "A9",
+    "title": "首冊第 9 課 動物狂歡會"
+   },
+   {
+    "no": "1",
+    "title": "拍拍手"
+   },
+   {
+    "no": "2",
+    "title": "這是誰的"
+   },
+   {
+    "no": "3",
+    "title": "秋千"
+   },
+   {
+    "no": "4",
+    "title": "大個子，小個子"
+   },
+   {
+    "no": "5",
+    "title": "比一比"
+   },
+   {
+    "no": "6",
+    "title": "小路"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1629/views/5-1國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1581/views/5-1國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1526/views/5-1國語文.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134698/134698_115_B-01_1A.pdf"
+  ],
+  "note": "一上分兩本：首冊（注音，第1–9課、單元1–3）與第一冊（課次、單元編號重新從1起算）。units 以 book 欄區分，對應錯題時須同時看 book。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "康軒",
+  "grade": 2,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "新學年新希望"
+   },
+   {
+    "no": "2",
+    "title": "一起做早餐"
+   },
+   {
+    "no": "3",
+    "title": "走過小巷"
+   },
+   {
+    "no": "4",
+    "title": "運動會"
+   },
+   {
+    "no": "5",
+    "title": "坐竹籃船"
+   },
+   {
+    "no": "6",
+    "title": "小鎮的柿餅節"
+   },
+   {
+    "no": "7",
+    "title": "國王的新衣裳"
+   },
+   {
+    "no": "8",
+    "title": "「聰明」的小熊"
+   },
+   {
+    "no": "9",
+    "title": "大象有多重？"
+   },
+   {
+    "no": "10",
+    "title": "新年快樂"
+   },
+   {
+    "no": "11",
+    "title": "遠方來的黑皮"
+   },
+   {
+    "no": "12",
+    "title": "我愛冬天"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1504/views/5-2國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1435/views/5-2國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1566/views/5-2國語文.pdf"
+  ],
+  "note": "三校一致。計畫中未逐一列出各單元的學習地圖。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "康軒",
+  "grade": 3,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "字的小旅行"
+   },
+   {
+    "no": "2",
+    "title": "妙故事點點名"
+   },
+   {
+    "no": "3",
+    "title": "繞口令村"
+   },
+   {
+    "no": "4",
+    "title": "小丑魚和海葵"
+   },
+   {
+    "no": "5",
+    "title": "飛舞的絲帶"
+   },
+   {
+    "no": "6",
+    "title": "小女生"
+   },
+   {
+    "no": "7",
+    "title": "淡水小鎮"
+   },
+   {
+    "no": "8",
+    "title": "安平古堡參觀記"
+   },
+   {
+    "no": "9",
+    "title": "馬太鞍的巴拉告"
+   },
+   {
+    "no": "10",
+    "title": "狐狸的故事"
+   },
+   {
+    "no": "11",
+    "title": "巨人的花園"
+   },
+   {
+    "no": "12",
+    "title": "模仿貓"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1526/views/5-3國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1566/views/5-3國語文.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134698/134698_115_B-01_3A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134681/134681_115_B-01_3A.pdf"
+  ],
+  "note": "彰化兩校（明載康軒版3上）與屏東兩校一致。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "康軒",
+  "grade": 4,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "水陸小高手"
+   },
+   {
+    "no": "2",
+    "title": "放學後"
+   },
+   {
+    "no": "3",
+    "title": "我的籃球夢"
+   },
+   {
+    "no": "4",
+    "title": "永遠的馬偕"
+   },
+   {
+    "no": "5",
+    "title": "假如給我三天光明"
+   },
+   {
+    "no": "6",
+    "title": "攀登生命的高峰"
+   },
+   {
+    "no": "7",
+    "title": "美味的一堂課"
+   },
+   {
+    "no": "8",
+    "title": "建築界的長頸鹿"
+   },
+   {
+    "no": "9",
+    "title": "請到我的家鄉來"
+   },
+   {
+    "no": "10",
+    "title": "奇幻旋律"
+   },
+   {
+    "no": "11",
+    "title": "兔子先生等等我"
+   },
+   {
+    "no": "12",
+    "title": "老鞋匠和小精靈"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1585/views/5-4國語文.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134702/134702_115_B-01_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/130601/130601_115_B-01_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134631/134631_115_B-01_4A.pdf",
+   "https://www.cp.ptc.edu.tw/storage/134724/134724_115_B-01_4A.pdf"
+  ],
+  "note": "版本名稱只有彰化水尾國小（plans/1585）明載康軒版；屏東四校 PDF 未標版本，但單元與課名完全相同。注意翰林四上第二課也叫「請到我的家鄉來」，與康軒第九課同名。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "康軒",
+  "grade": 5,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "蚊帳大使"
+   },
+   {
+    "no": "2",
+    "title": "從空中看臺灣"
+   },
+   {
+    "no": "3",
+    "title": "攀岩高手"
+   },
+   {
+    "no": "4",
+    "title": "恆久的美"
+   },
+   {
+    "no": "5",
+    "title": "它抓得住你──商標的故事"
+   },
+   {
+    "no": "6",
+    "title": "故事「動」起來"
+   },
+   {
+    "no": "7",
+    "title": "為生命找出口"
+   },
+   {
+    "no": "8",
+    "title": "最勇敢的女孩"
+   },
+   {
+    "no": "9",
+    "title": "在挫折中成長"
+   },
+   {
+    "no": "10",
+    "title": "山中寄情"
+   },
+   {
+    "no": "11",
+    "title": "與達駭黑熊走入山林"
+   },
+   {
+    "no": "12",
+    "title": "荒島上的國王"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1515/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1490/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1510/views/5-5國語文.pdf"
+  ],
+  "note": "三校一致。第五課主副標之間原文為破折號（PDF 表格中顯示成直線「∣」，內文標題為「—」），此處寫成「──」。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "康軒",
+  "grade": 6,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "跑道"
+   },
+   {
+    "no": "2",
+    "title": "朱子治家格言選"
+   },
+   {
+    "no": "3",
+    "title": "談遇見更好的自己"
+   },
+   {
+    "no": "4",
+    "title": "臺灣美食詩選"
+   },
+   {
+    "no": "5",
+    "title": "最好的味覺禮物"
+   },
+   {
+    "no": "6",
+    "title": "珍珠奶茶"
+   },
+   {
+    "no": "7",
+    "title": "大小剛好的鞋子"
+   },
+   {
+    "no": "8",
+    "title": "狐假虎威"
+   },
+   {
+    "no": "9",
+    "title": "空城計"
+   },
+   {
+    "no": "10",
+    "title": "耶誕節"
+   },
+   {
+    "no": "11",
+    "title": "下午茶風波"
+   },
+   {
+    "no": "12",
+    "title": "橘子"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1526/views/5-6國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1481/views/5-6國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1561/views/5-6國語文.pdf"
+  ],
+  "note": "三校一致。另一校（原斗國中小 plans/1393）第十二課寫「祕密花園」且無閱讀階梯二，研判沿用舊版計畫，未採用。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "翰林",
+  "grade": 1,
+  "word": "課",
+  "units": [
+   {
+    "no": "A1",
+    "title": "首冊第 1 課 手拉手"
+   },
+   {
+    "no": "A2",
+    "title": "首冊第 2 課 排一排"
+   },
+   {
+    "no": "A3",
+    "title": "首冊第 3 課 來數數"
+   },
+   {
+    "no": "A4",
+    "title": "首冊第 4 課 找一找"
+   },
+   {
+    "no": "A5",
+    "title": "首冊第 5 課 雨來了"
+   },
+   {
+    "no": "A6",
+    "title": "首冊第 6 課 山坡上的學校"
+   },
+   {
+    "no": "A7",
+    "title": "首冊第 7 課 值日生"
+   },
+   {
+    "no": "A8",
+    "title": "首冊第 8 課 運動會"
+   },
+   {
+    "no": "A9",
+    "title": "首冊第 9 課 做卡片"
+   },
+   {
+    "no": "1",
+    "title": "一起走"
+   },
+   {
+    "no": "2",
+    "title": "大風吹"
+   },
+   {
+    "no": "3",
+    "title": "火車過山洞"
+   },
+   {
+    "no": "4",
+    "title": "請問"
+   },
+   {
+    "no": "5",
+    "title": "七彩的滑梯"
+   },
+   {
+    "no": "6",
+    "title": "秋千"
+   },
+   {
+    "no": "7",
+    "title": "回音"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1463/views/5-1國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1622/views/5-1國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1500/views/5-1國語文.pdf"
+  ],
+  "note": "一上分首冊與第一冊，課次與單元編號在第一冊重新從1起算，以 book 欄區分。首冊兩個單元在課程計畫中只寫「第壹單元／第貳單元」未列單元名，title 留空。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "翰林",
+  "grade": 2,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "我的心情"
+   },
+   {
+    "no": "2",
+    "title": "彩色的天空"
+   },
+   {
+    "no": "3",
+    "title": "國王做新衣"
+   },
+   {
+    "no": "4",
+    "title": "水草下的呱呱"
+   },
+   {
+    "no": "5",
+    "title": "沙灘上的畫"
+   },
+   {
+    "no": "6",
+    "title": "草叢裡的星星"
+   },
+   {
+    "no": "7",
+    "title": "不一樣的美食"
+   },
+   {
+    "no": "8",
+    "title": "美食分享日"
+   },
+   {
+    "no": "9",
+    "title": "好味道"
+   },
+   {
+    "no": "10",
+    "title": "加加減減"
+   },
+   {
+    "no": "11",
+    "title": "奇怪的門"
+   },
+   {
+    "no": "12",
+    "title": "詠鵝"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1630/views/5-2國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1569/views/5-2國語文.pdf"
+  ],
+  "note": "兩校一致（第三冊）。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "翰林",
+  "grade": 3,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "時間是什麼"
+   },
+   {
+    "no": "2",
+    "title": "妙用便利貼"
+   },
+   {
+    "no": "3",
+    "title": "提早五分鐘"
+   },
+   {
+    "no": "4",
+    "title": "水滾了"
+   },
+   {
+    "no": "5",
+    "title": "為梨花撐傘"
+   },
+   {
+    "no": "6",
+    "title": "小鉛筆大學問"
+   },
+   {
+    "no": "7",
+    "title": "風的味道"
+   },
+   {
+    "no": "8",
+    "title": "寄居蟹找新家"
+   },
+   {
+    "no": "9",
+    "title": "阿塱壹古道"
+   },
+   {
+    "no": "10",
+    "title": "秋千上的婚禮"
+   },
+   {
+    "no": "11",
+    "title": "一路平安"
+   },
+   {
+    "no": "12",
+    "title": "不一樣的團圓"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1493/views/5-3國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1410/views/5-3國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1611/views/5-3國語文.pdf"
+  ],
+  "note": "三校一致（第五冊）。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "翰林",
+  "grade": 4,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "美麗島"
+   },
+   {
+    "no": "2",
+    "title": "請到我的家鄉來"
+   },
+   {
+    "no": "3",
+    "title": "鏡頭下的家鄉"
+   },
+   {
+    "no": "4",
+    "title": "飛行夢"
+   },
+   {
+    "no": "5",
+    "title": "月光下"
+   },
+   {
+    "no": "6",
+    "title": "又遠又近的月亮"
+   },
+   {
+    "no": "7",
+    "title": "松鼠先生的麵包"
+   },
+   {
+    "no": "8",
+    "title": "平凡的大俠"
+   },
+   {
+    "no": "9",
+    "title": "王子折箭"
+   },
+   {
+    "no": "10",
+    "title": "海中的熱帶雨林"
+   },
+   {
+    "no": "11",
+    "title": "美食島"
+   },
+   {
+    "no": "12",
+    "title": "寧靜的音樂會"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1521/views/5-4國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1600/views/5-4國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1624/views/5-4國語文.pdf"
+  ],
+  "note": "三校一致（第七冊）。愛閱讀一的排課週次各校略有不同（一校排在第一單元後），課本位置以第二單元後為多數。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "翰林",
+  "grade": 5,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "你我之間"
+   },
+   {
+    "no": "2",
+    "title": "風起，大家都在"
+   },
+   {
+    "no": "3",
+    "title": "廉頗與藺相如"
+   },
+   {
+    "no": "4",
+    "title": "來場快樂的桌遊"
+   },
+   {
+    "no": "5",
+    "title": "超級英雄"
+   },
+   {
+    "no": "6",
+    "title": "世足賽的贏家"
+   },
+   {
+    "no": "7",
+    "title": "美景閒情──詩兩首"
+   },
+   {
+    "no": "8",
+    "title": "葫蘆瓜"
+   },
+   {
+    "no": "9",
+    "title": "窗邊的鳴聲"
+   },
+   {
+    "no": "10",
+    "title": "敏銳觀察"
+   },
+   {
+    "no": "11",
+    "title": "你一定會聽見的"
+   },
+   {
+    "no": "12",
+    "title": "藍色連身裙"
+   }
+  ],
+  "verified": true,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1521/views/5-5國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1528/views/5-5國語文.pdf"
+  ],
+  "note": "兩校一致（第九冊）。"
+ },
+ {
+  "year": 115,
+  "term": 1,
+  "subject": "zh",
+  "publisher": "翰林",
+  "grade": 6,
+  "word": "課",
+  "units": [
+   {
+    "no": "1",
+    "title": "遇見自己"
+   },
+   {
+    "no": "2",
+    "title": "為什麼大家不理我？"
+   },
+   {
+    "no": "3",
+    "title": "孔子說的話"
+   },
+   {
+    "no": "4",
+    "title": "向大自然學習"
+   },
+   {
+    "no": "5",
+    "title": "樹的聯想"
+   },
+   {
+    "no": "6",
+    "title": "善用自嘲，展現幽默"
+   },
+   {
+    "no": "7",
+    "title": "跟著公共藝術去旅行"
+   },
+   {
+    "no": "8",
+    "title": "街頭藝術家"
+   },
+   {
+    "no": "9",
+    "title": "戲臺上的她與他"
+   },
+   {
+    "no": "10",
+    "title": "過故人莊"
+   },
+   {
+    "no": "11",
+    "title": "來一碗溫暖的羹湯"
+   },
+   {
+    "no": "12",
+    "title": "存根"
+   }
+  ],
+  "verified": false,
+  "sources": [
+   "https://curriculum.chc.edu.tw/years/115/plans/1546/views/5-6國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1540/views/5-6國語文.pdf",
+   "https://curriculum.chc.edu.tw/years/115/plans/1521/views/5-6國語文.pdf"
+  ],
+  "note": "單元與課次三校一致（第十一冊），唯第三課課名有出入：兩校寫「孔子說的話」，一校（plans/1546）單元欄寫「孔子說的」、內文寫「孔子的話」。此處採多數寫法，課名用字請對照課本確認。"
+ }
+]

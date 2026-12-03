@@ -10,7 +10,7 @@ const bank=()=>({id:'bk',subject:'數學',questions:Array.from({length:30},(_,i)
 const state=()=>({ok:true,consent:true,subjects:{math:{weak:[{key:'wabc',tag:'neg',w:1}],review:[]}},checks:[{checkId:'check1',subject:'math',items:Array.from({length:10},(_,i)=>({id:'q'+i,q:'p1專屬題目 '+i,o:['甲','乙']}))}]});
 async function open(t,pid='p1'){
   const errors=[],vc=new VirtualConsole();vc.on('jsdomError',e=>{if(!e.message.includes('navigation'))errors.push(e)});
-  const dom=new JSDOM(html,{url:'https://quiz.invalid',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){w.localStorage.setItem('player',JSON.stringify(pid));w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}}}});
+  const dom=new JSDOM(html,{url:'https://quiz.invalid',runScripts:'dangerously',virtualConsole:vc,beforeParse(w){try{w.localStorage.setItem('diag-mode','full')}catch(e){}w.localStorage.setItem('player',JSON.stringify(pid));w.scrollTo=()=>{};w.matchMedia=()=>({matches:false,addEventListener(){},removeEventListener(){}});w.speechSynthesis={cancel(){},getVoices(){return []},speak(){},addEventListener(){}}}});
   const w=dom.window;t.after(()=>{w.close();assert.deepEqual(errors,[])});await settle();w.document.querySelectorAll('script').forEach(x=>x.remove());
   return w;
 }
